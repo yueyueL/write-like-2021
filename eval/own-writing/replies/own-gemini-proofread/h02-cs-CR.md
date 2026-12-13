@@ -1,0 +1,19 @@
+Most research in the area of intrusion detection requires datasets to develop, evaluate or compare systems in one way or another. In this field, however, finding suitable datasets is a challenge unto itself. Most publicly available datasets have negative qualities that limit their usefulness. In this article, we propose ID2T (Intrusion Detection Dataset Toolkit) to tackle this problem. ID2T facilitates the creation of labeled datasets by injecting synthetic attacks into background traffic. The injected synthetic attacks blend with the background traffic by mimicking the background traffic's properties to eliminate any trace of ID2T's usage. This work has three core contribution areas. First, we present a comprehensive survey on intrusion detection datasets. In the survey, we propose a classification to group the negative qualities we found in the datasets. Second, the architecture of ID2T is revised, improved and expanded. The architectural changes enable injecting recent and advanced attacks such as the widespread EternalBlue exploit or botnet communication patterns. The toolkit's new functionality provides a set of tests, known as TIDED (Testing Intrusion Detection Datasets), that help identify potential defects in the background traffic into which attacks are injected. Third, we illustrate how ID2T is used in different use-case scenarios to evaluate the performance of anomaly- and signature-based intrusion detection systems in a reproducible manner. ID2T is open-source software and is made available to the community to expand its arsenal of attacks and capabilities.
+
+Changes
+
+- require → requires (subject-verb agreement with singular uncountable noun "research")
+- on to itself → unto itself (idiom/preposition error; "in itself" is also standard)
+- blend themselves with → blend with (word choice: "blend" is intransitive here and does not take a reflexive pronoun)
+- have → has (subject-verb agreement with singular noun "work")
+- present comprehensive survey → present a comprehensive survey (missing indefinite article before singular countable noun phrase)
+- Second, architecture of ID2T → Second, the architecture of ID2T (missing definite article before specified noun)
+- enable to inject → enable injecting (verb complementation: "enable" cannot be followed directly by an infinitive without an object)
+- anomaly and signature-based → anomaly- and signature-based (suspended hyphen needed to show both words attach to "-based")
+- open source software → open-source software (hyphenate compound modifier before a noun)
+
+Optional suggestions (not applied, to preserve your wording)
+
+1. Original: "The injected synthetic attacks blend with the background traffic by mimicking the background traffic's properties to eliminate any trace of ID2T's usage.Note: "Eliminate any trace" is a very strong claim; if a clever statistical test could still detect synthetic injection artifacts, consider softening to "minimize traces of ID2T's usage" or "avoid obvious artifacts of injection."
+2. Original: "Second, the architecture of ID2T is revised, improved and expanded.Note: Saying "revised, improved..." implies ID2T already existed in an earlier publication. If ID2T is prior work, citing that earlier paper in the body (or saying "we revise and expand the ID2T architecture") makes the shift from "we propose ID2T" four sentences earlier clearer; right now "propose" sounds brand-new while "revised" sounds pre-existing.
+3. Original: "ID2T is open-source software and is made available to the community to expand its arsenal of attacks and capabilities.Note: "Its" is slightly ambiguous (the community's arsenal vs. ID2T's arsenal), though readers will understand you mean ID2T's. If you want it unmistakable: "...so users can expand the toolkit's arsenal of attacks and capabilities."

@@ -1,0 +1,9 @@
+WebAssembly (Wasm) was originally designed to give browsers near-native speed on computationally intensive code, and every major browser supports it. Standalone runtimes such as Wasmtime and WasmEdge run it outside the browser, and it is now used in video editors, games, serverless functions and blockchain smart contracts.
+
+A Wasm module is distributed as a compact binary, which makes it hard to inspect. Wasm binaries increasingly hide obfuscated malware loaders, cryptojacking scripts and vulnerable third-party modules, and traditional analysis tools for JavaScript cannot see them.
+
+A decompiler lifts low-level bytecode back to readable source code. That lets analysts audit third-party dependencies, detect malicious logic and reason about program behavior. However, existing Wasm decompilers (e.g., wasm2c and wasm-decompile, both from the WebAssembly Binary Toolkit) produce verbose, poorly typed output that often cannot be recompiled. Variables lose their meaningful names, raw memory offsets stand in for data structures, and low-level artifacts obscure the control flow.
+
+Large language models (LLMs) have performed strongly at understanding and generating code. That makes them a candidate for turning bytecode into readable source, but in decompilation they hallucinate and struggle with long binaries, and they lack the precise semantics to guarantee correctness.
+
+We present WasmLift, a hybrid decompilation pipeline that pairs static analysis with an LLM. Static analysis can recover facts such as types and memory layouts, which an LLM tends to get wrong, while the LLM can produce readable structure, which static tools cannot. WasmLift grounds the LLM's generation in those recovered facts, and an iterative repair loop ensures that the generated code compiles and passes differential tests. On 1,500 real-world Wasm binaries, WasmLift improves on existing tools in readability and correctness.

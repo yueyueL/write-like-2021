@@ -1,0 +1,97 @@
+word	use_instead	evidence	note
+delve	study; examine; analyze; look at	Tier 1 AI word (references/vocabulary.md)	or say what was found
+underscore	show; confirm; make clear; (cut)	Tier 1 AI word (references/vocabulary.md); 16x more common in 2025-26 abstracts	when it means emphasize
+showcase	show; present; demonstrate	Tier 1 AI word (references/vocabulary.md)	
+intricate	complex; detailed	Tier 1 AI word (references/vocabulary.md)	or name the parts
+intricacies	details	Tier 1 AI word (references/vocabulary.md)	
+meticulous	careful	Tier 1 AI word (references/vocabulary.md)	or describe the procedure
+meticulously	carefully	Tier 1 AI word (references/vocabulary.md)	or describe the procedure
+commendable	(cut)	Tier 1 AI word (references/vocabulary.md)	or state what is good about it
+pivotal	central; main; decisive	Tier 1 AI word (references/vocabulary.md)	or give the evidence of importance
+realm	field; area; (cut)	Tier 1 AI word (references/vocabulary.md)	"in the realm of security" becomes "in security"
+garner	get; receive; attract	Tier 1 AI word (references/vocabulary.md)	
+boast	have	Tier 1 AI word (references/vocabulary.md)	
+groundbreaking	new; first	Tier 1 AI word (references/vocabulary.md)	or state what it made possible
+tapestry	(cut)	Tier 1 AI word (references/vocabulary.md)	
+testament to	evidence of; show	Tier 1 AI word (references/vocabulary.md)	
+invaluable	useful	Tier 1 AI word (references/vocabulary.md)	or say for what
+noteworthy	important; (cut)	Tier 1 AI word (references/vocabulary.md)	or say why it matters
+unwavering	(cut)	Tier 1 AI word (references/vocabulary.md)	
+seamless	direct; automatic	Tier 1 AI word (references/vocabulary.md)	or say what is integrated
+seamlessly	directly; automatically	Tier 1 AI word (references/vocabulary.md)	
+multifaceted	complex	Tier 1 AI word (references/vocabulary.md)	or name the parts
+interplay	interaction; relation	Tier 1 AI word (references/vocabulary.md)	
+burgeoning	growing	Tier 1 AI word (references/vocabulary.md)	give the growth figure if known
+uncharted	unstudied; new	Tier 1 AI word (references/vocabulary.md)	
+unveil	present; report; release	Tier 1 AI word (references/vocabulary.md)	
+harness	use	Tier 1 AI word (references/vocabulary.md)	figurative only; keep "test harness"
+unlock	allow; make possible	Tier 1 AI word (references/vocabulary.md)	figurative only
+landscape	field; area; (cut)	Tier 1 AI word (references/vocabulary.md)	keep "loss landscape" and "fitness landscape"
+cutting-edge	recent; current; modern	Tier 1 AI word (references/vocabulary.md)	or name the method
+transformative	(cut)	Tier 1 AI word (references/vocabulary.md)	say what changes and for whom
+holistic	complete; overall	Tier 1 AI word (references/vocabulary.md)	or name what is included
+synergy	combined effect; interaction	Tier 1 AI word (references/vocabulary.md)	say what each part adds
+revolutionize	change	Tier 1 AI word (references/vocabulary.md)	say how
+paramount	important; (cut)	Tier 1 AI word (references/vocabulary.md)	
+ever-evolving	changing	Tier 1 AI word (references/vocabulary.md)	
+endeavor	work; effort; project	Tier 1 AI word (references/vocabulary.md)	
+embark on	start; begin	Tier 1 AI word (references/vocabulary.md)	
+elevate	raise; improve; increase	Tier 1 AI word (references/vocabulary.md)	
+bolster	support; strengthen	Tier 1 AI word (references/vocabulary.md)	
+foster	encourage; support; build	Tier 1 AI word (references/vocabulary.md)	
+navigate	handle; deal with	Tier 1 AI word (references/vocabulary.md)	figurative only; keep literal and user-interface navigation
+nuanced	detailed; subtle	Tier 1 AI word (references/vocabulary.md)	or state the qualification
+crucial	important; necessary; central	Tier 2 AI word (references/vocabulary.md)	
+crucially	(cut)	Tier 2 AI word (references/vocabulary.md)	
+notably	in particular; (cut)	Tier 2 AI word (references/vocabulary.md)	
+additionally	also; in addition	Tier 2 AI word (references/vocabulary.md)	
+furthermore	also; in addition; (cut)	Tier 2 AI word (references/vocabulary.md)	keep only where a real addition follows
+moreover	also; in addition; (cut)	Tier 2 AI word (references/vocabulary.md)	keep only where a real addition follows
+comprehensive	complete; full; detailed; (cut)	Tier 2 AI word (references/vocabulary.md)	
+comprehensively	fully; in detail; (cut)	Tier 2 AI word (references/vocabulary.md)	
+robust	reliable; stable	Tier 2 AI word (references/vocabulary.md)	keep technical senses: robust optimization, robust statistics, robustness as a measured property
+leverage	use; exploit; build on	Tier 2 AI word (references/vocabulary.md)	
+enhance	improve; increase	Tier 2 AI word (references/vocabulary.md); rising in 2025-26 abstracts	
+facilitate	help; allow; support	Tier 2 AI word (references/vocabulary.md)	
+utilize	use	Tier 2 AI word (references/vocabulary.md)	
+utilization	use	Tier 2 AI word (references/vocabulary.md)	keep measured utilization, such as CPU utilization
+novel	new; (cut)	Tier 2 AI word (references/vocabulary.md)	cut when "we propose" already says it; keep "novel coronavirus" and "novel object"
+significantly	greatly; clearly; (cut)	Tier 2 AI word (references/vocabulary.md)	keep when a statistical test was run
+remarkable	large; clear; (cut)	Tier 2 AI word (references/vocabulary.md)	give the number
+remarkably	(cut)	Tier 2 AI word (references/vocabulary.md)	
+profound	large; strong; deep	Tier 2 AI word (references/vocabulary.md)	
+valuable	useful	Tier 2 AI word (references/vocabulary.md)	or say for what
+insights	results; evidence; understanding	Tier 2 AI word (references/vocabulary.md)	
+diverse	different; many	Tier 2 AI word (references/vocabulary.md); rising in 2025-26 abstracts	
+various	different; several; many	Tier 2 AI word (references/vocabulary.md)	
+ultimately	(cut)	Tier 2 AI word (references/vocabulary.md)	
+thereby	thus; (cut)	Tier 2 AI word (references/vocabulary.md)	or write a second sentence
+streamline	simplify; speed up	Tier 2 AI word (references/vocabulary.md)	
+empower	allow; let; help	Tier 2 AI word (references/vocabulary.md)	
+advancements	advances; progress	Tier 2 AI word (references/vocabulary.md)	
+align with	match; agree with; fit	Tier 2 AI word (references/vocabulary.md)	
+vital	important; necessary	Tier 2 AI word (references/vocabulary.md)	
+emerge as	has become; is now	Tier 2 AI word (references/vocabulary.md)	
+compelling	strong; convincing	Tier 2 AI word (references/vocabulary.md)	
+intriguing	interesting; surprising	Tier 2 AI word (references/vocabulary.md)	
+play a crucial role	is important for; is needed for; affect	Tier 2 AI word (references/vocabulary.md) phrase	or say what it does
+play a pivotal role	is important for; is needed for; affect	Tier 2 AI word (references/vocabulary.md) phrase	or say what it does
+play a vital role	is important for; is needed for; affect	Tier 2 AI word (references/vocabulary.md) phrase	or say what it does
+in the context of	in; for	Tier 2 AI word (references/vocabulary.md) phrase	
+a wide range of	many; different	Tier 2 AI word (references/vocabulary.md) phrase	
+alongside	with; together with; as well as	31x more common in AI drafts than in matched human papers (research/FINDINGS.md)	
+evaluate across	evaluate on; test on	78x more common in AI drafts than in matched human papers (research/FINDINGS.md)	
+compare against	compare with; compare to	20x more common in AI drafts than in matched human papers (research/FINDINGS.md)	
+highlight	show; point to; (cut)	3.2x more common in 2025-26 abstracts (research/FINDINGS.md)	
+shed light on	explain; show; clarify	stock phrase (references/vocabulary.md)	
+pave the way for	allow; make possible; (cut)	stock phrase (references/vocabulary.md)	
+open new avenues	(cut)	stock phrase (references/vocabulary.md)	or name the next step
+hold great promise	(cut)	stock phrase (references/vocabulary.md)	say what it could do and the evidence
+with the rapid development of	(cut)	stock phrase (references/vocabulary.md)	open with a fact and its citation
+attract increasing attention	(cut)	stock phrase (references/vocabulary.md)	open with a fact and its citation
+bridge this gap	(cut)	stock phrase (references/vocabulary.md)	name the gap and what this paper does
+address these challenges	(cut)	stock phrase (references/vocabulary.md)	name the problem and the fix
+remain unexplored	has not been studied; is not known	stock phrase (references/vocabulary.md)	name the closest work
+remain challenging	is still difficult; is difficult	stock phrase (references/vocabulary.md)	say what fails and when
+it is worth noting that	(cut)	stock phrase (references/vocabulary.md)	
+serve as	is; is used as	inflated verb (SKILL.md section 17)	

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build output: attach the zips to a GitHub release instead
+dist/
+
+# Your own voice profile, if you save it in the repo root
+/voice-profile.md
+
+# Test scratch and private material, never committed
+eval/private/
+eval/own-writing/incoming/
+eval/results/gptzero-raw/
+
+# Research caches (large; rebuild with research/corpus/build_corpus.py)
+research/corpus/cache/
+research/corpus/manifest.csv
+research/.venv/
+research/work/

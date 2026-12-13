@@ -1,0 +1,11 @@
+Originally designed to run computationally intensive code in browsers at near-native speed, WebAssembly (Wasm) now powers video editors and games as well as serverless functions and blockchain smart contracts. All major browsers support it, and standalone runtimes such as Wasmtime and WasmEdge run it outside the browser.
+
+This growth has a cost for security. Because Wasm modules are distributed as compact binaries, they are difficult to inspect, and attackers have taken notice. Cryptojacking scripts, obfuscated malware loaders, and vulnerable third-party modules increasingly hide inside Wasm binaries, where JavaScript-focused analysis tools cannot see them. Security analysts therefore need a way to understand what a Wasm module actually does.
+
+A natural way to do this is decompilation, which lifts low-level bytecode back into readable source code so that analysts can reason about program behavior, audit third-party dependencies, and detect malicious logic. However, existing Wasm decompilers, such as wasm2c and wasm-decompile from the WebAssembly Binary Toolkit, produce output that is verbose, poorly typed, and often impossible to recompile. Variables lose their meaningful names and data structures are flattened into raw memory offsets; low-level artifacts also obscure the control flow.
+
+Large language models (LLMs) perform well at code understanding and generation, so they may be able to turn raw bytecode into human-readable source code. Applying LLMs to decompilation is not straightforward, however, because models hallucinate, struggle with long binaries, and lack the precise semantics needed to guarantee correctness.
+
+We present WasmLift, a hybrid approach that combines program analysis with LLMs. The idea behind it is that static analysis can recover the facts an LLM tends to get wrong, such as types and memory layouts, while the LLM can produce the readable structure that static tools cannot.
+
+We design a decompilation pipeline that grounds LLM generation in type and memory-layout facts recovered by static analysis, and an iterative repair loop that ensures the generated code compiles and passes differential tests. On 1,500 real-world Wasm binaries, WasmLift substantially improves on existing tools in both readability and correctness.

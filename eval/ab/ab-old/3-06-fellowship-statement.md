@@ -1,0 +1,7 @@
+My interest in software security began as an undergraduate, when I learned that one overlooked vulnerability can compromise a whole system, and it has shaped my research ever since. During my PhD, I developed techniques that detect vulnerabilities in WebAssembly binaries, and the work has been published at venues such as ICSE, FSE, and USENIX Security.
+
+Industry partners have adopted my work on automated vulnerability detection, and I have released research tools and datasets to the open-source community. I have also mentored several undergraduate and Master's students. Working with them has made me value training new researchers even more.
+
+This fellowship would let me establish myself as an independent researcher and pursue a research agenda that combines program analysis and artificial intelligence. Securing AI-generated code matters more as large language models become embedded in software development workflows. My proposed research will address this by developing techniques that detect vulnerabilities in AI-generated code and repair them, so that the productivity gains from AI do not weaken software security.
+
+My expertise in binary analysis and my experience applying machine learning to software engineering problems together prepare me to lead this research. The host institution's research environment and industry connections will let me turn my research into impact. In the long term, I intend to build a research program that advances the field and contributes to a safer digital future for Australia and the world.

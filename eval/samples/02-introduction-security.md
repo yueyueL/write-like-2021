@@ -1,0 +1,13 @@
+WebAssembly (Wasm) has become a core part of the modern web platform. Originally designed to run computationally intensive code in browsers at near-native speed, it now powers everything from video editors and games to serverless functions and blockchain smart contracts. All major browsers support it, and standalone runtimes such as Wasmtime and WasmEdge have extended its reach far beyond the browser.
+
+This growth has a cost. Because Wasm modules are distributed as compact binaries, they are difficult to inspect—and attackers have taken notice. Cryptojacking scripts, obfuscated malware loaders, and vulnerable third-party modules increasingly hide inside Wasm binaries, where traditional JavaScript-focused analysis tools cannot see them. For security analysts, understanding what a Wasm module actually does is no longer optional; it is essential.
+
+Decompilation offers a natural path forward. By lifting low-level bytecode back into readable source code, decompilers allow analysts to reason about program behavior, audit third-party dependencies, and detect malicious logic. However, existing Wasm decompilers, such as wasm2c and wasm-decompile from the WebAssembly Binary Toolkit, produce output that is verbose, poorly typed, and often impossible to recompile. Variables lose their meaningful names, data structures are flattened into raw memory offsets, and control flow is obscured by low-level artifacts.
+
+Recent advances in large language models (LLMs) suggest a promising alternative. LLMs have shown strong performance in code understanding and generation, raising a natural question: can they bridge the gap between raw bytecode and human-readable source code? Yet applying LLMs to decompilation is not straightforward. Models hallucinate, struggle with long binaries, and lack the precise semantics needed to guarantee correctness.
+
+In this paper, we present WasmLift, a hybrid approach that combines the semantic precision of program analysis with the generative power of LLMs. Our key insight is that static analysis can recover the facts an LLM tends to get wrong, such as types and memory layouts, while the LLM can produce the readable structure that static tools cannot. Our contributions are as follows:
+
+- **Hybrid decompilation pipeline:** We design a pipeline that grounds LLM generation in type and memory-layout facts recovered by static analysis.
+- **Recompilability guarantee:** We introduce an iterative repair loop that ensures the generated code compiles and passes differential tests.
+- **Comprehensive evaluation:** We evaluate WasmLift on 1,500 real-world Wasm binaries, demonstrating substantial improvements in readability and correctness over existing tools.

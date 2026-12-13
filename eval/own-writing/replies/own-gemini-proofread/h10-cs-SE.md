@@ -1,0 +1,21 @@
+Organizations heavily depend on enterprise systems (ES), which are unlikely to develop their full potential if end-users neglect system usage. Accordingly, organizations attempt to overcome barriers to end-user acceptance in the ES context, which can be attributed to several factors on the ES, organizational, and end-user levels. Trying to take advantage of the growing passion for games, gamification is a phenomenon proposed to motivate people by applying elements common to games in other contexts, which has the potential to increase end-user acceptance. While initial applications of gamification exist in areas such as finance, health, and education, the utility of gamifying ES has not been explored in depth. Aiming to understand how gamification can be applied to ES to increase user motivation, we analyze the literature concerning game elements (i.e., mechanics and dynamics) used in gamification and related risks. Our study yields a synthesis of mechanics in clusters of system design, challenges, rewards, and user specifics as well as related dynamics. We discuss the extent to which the game elements can be used to address ES acceptance barriers. While our study reveals that gamification has potential for motivating ES users, future research should analyze concrete implementations of gamification in ES contexts to investigate long-term effects.
+
+Changes
+
+- highly depend of → heavily depend on (collocation and preposition: depend takes on, and heavily or strongly modifies depend rather than highly)
+- several factor → several factors (plural noun after several)
+- on ES, organizational, and end-user level → on the ES, organizational, and end-user levels (missing definite article and plural noun for three distinct levels)
+- Gamification → gamification (common noun; lowercase in mid-sentence across all 6 occurrences unless your target venue treats it as a defined proper term)
+- that have the potential → , which has the potential (that have grammatically attached to other contexts; , which has refers back to gamification/applying game elements)
+- first applications → initial applications (idiomatic word choice when there is no the; alternatively the first applications)
+- utility of → the utility of (missing definite article before a post-modified singular noun)
+- in-depth → in depth (hyphenated in-depth is an adjective before a noun; adverbial phrase after a verb takes no hyphen)
+- analyze literature → analyze the literature (idiomatic definite article when referring to a specific body of research)
+- yields synthesis → yields a synthesis (singular countable noun requires an indefinite article)
+- our study reveal → our study reveals (third-person singular subject-verb agreement)
+
+Optional suggestions (not applied, to preserve your wording and keep edits minimal)
+
+1. "Trying to take advantage of the growing passion for games, gamification is a phenomenon proposed to motivate people by applying elements common to games in other contexts, which has the potential to increase end-user acceptance." — Grammar note: "Trying to take advantage..." is a dangling participle because gamification itself is not trying; researchers or organizations are. If you want to fix it yourself without changing much: "Building on the growing passion for games, gamification has been proposed to motivate people by applying game elements in non-game contexts, potentially increasing end-user acceptance."
+2. "Accordingly, organizations attempt to overcome barriers to end-user acceptance in the ES context, which can be attributed to several factors on the ES, organizational, and end-user levels." — Note: , which sits right next to the ES context rather than barriers. Moving in the ES context earlier makes the reference unambiguous: "Accordingly, in the ES context, organizations attempt to overcome barriers to end-user acceptance, which can be attributed to..."
+3. "Our study yields a synthesis of mechanics in clusters of system design, challenges, rewards, and user specifics as well as related dynamics." — Adding a comma before as well as ("...and user specifics, as well as related dynamics.") would make it clearer that related dynamics pairs with a synthesis of mechanics rather than being a fifth cluster.

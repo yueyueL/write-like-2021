@@ -1,0 +1,16 @@
+Option 1: Balanced Academic Polish (Recommended)
+Fixes grammatical errors, improves flow, and elevates vocabulary while preserving your exact sentence structure and meaning.
+
+> Organizations heavily depend on enterprise systems (ES), which cannot reach their full potential if underutilized by end-users. Accordingly, organizations strive to overcome barriers to end-user acceptance, which stem from various factors at the system, organizational, and individual levels. Capitalizing on the widespread appeal of gaming, gamification—the application of game-design elements in non-game contexts—has emerged as a promising approach to motivate users and foster system acceptance. While initial applications of gamification exist in finance, health, and education, its utility within ES remains largely unexplored. To understand how gamification can be applied to ES to enhance user motivation, we review the literature on game elements (i.e., mechanics and dynamics) and their associated risks. Our study synthesizes game mechanics into four clusters—system design, challenges, rewards, and user specifics—alongside their corresponding dynamics. Furthermore, we discuss the extent to which these elements can address ES acceptance barriers. While our findings indicate that gamification holds significant potential for motivating ES users, future research should examine concrete implementations in ES contexts to evaluate its long-term effects.
+
+Option 2: Concise & High-Impact
+Tighter phrasing suited for journals or conferences with strict word limits (154 words vs. your original 194).
+
+> Organizations rely heavily on enterprise systems (ES), yet these systems fail to reach their full potential when end-users resist adopting them. Barriers to ES acceptance arise from factors at the system, organizational, and user levels. Gamification—applying game elements to non-game contexts—leverages the broad appeal of games to boost motivation and user acceptance. Although gamification has been applied in finance, healthcare, and education, its utility for ES remains underexplored. To investigate how gamification can increase ES user motivation, we review the literature on game mechanics, dynamics, and associated risks. We synthesize mechanics into four clusters—system design, challenges, rewards, and user specifics—along with their related dynamics, and evaluate their potential to overcome ES acceptance barriers. Our findings demonstrate that gamification holds promise for motivating ES users; however, future empirical research on real-world ES implementations is needed to assess its long-term impact.
+
+Key Corrections Made
+
+- Prepositions & Agreement: Corrected "depend of" to "depend on", "several factor" to "various factors", and "our study reveal" to "our findings indicate/reveal".
+- Articles & Idiomatic Phrasing: Added missing articles ("the utility of", "a synthesis of", "at the ... levels") and replaced "neglect system usage" with more natural academic phrasing ("underutilized by end-users").
+- Capitalization: Lowercased "gamification"—in English academic writing, theoretical concepts and phenomena are not capitalized mid-sentence.
+- Clarity: Untangled the third sentence ("Trying to take advantage...") to avoid a dangling modifier, where "Gamification" was grammatically the one "trying" to take advantage.

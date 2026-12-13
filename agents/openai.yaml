@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Like 2021"
+  short_description: "Write academic English from real pre-2022 papers"
+  default_prompt: "Use $write-like-2021 to rewrite this section from real pre-2022 reference sentences, keeping every number, citation, and claim."

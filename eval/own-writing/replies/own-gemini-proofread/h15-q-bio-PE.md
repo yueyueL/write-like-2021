@@ -1,0 +1,25 @@
+We study the influence of the rate of the attainment of herd immunity (HI), in the absence of an approved vaccine, on the vulnerable population. We essentially ask the question: how hard could the evolution towards the desired herd immunity be on the lives of the vulnerables? We employ mathematical modelling (chemical network theory) and cellular automata-based computer simulations to study the human cost of an epidemic spread and an effective strategy to introduce HI. Implementation of different strategies to counter the spread of the disease requires a certain degree of quantitative understanding of the time dependence of the outcome. In this paper, our main objective is to gather an understanding of the dependence of the outcome on the rate of progress of HI. We generalize the celebrated SIR model (Susceptible-Infected-Removed) by compartmentalizing the susceptible population into two categories: (i) vulnerables and (ii) resilients, and study the dynamical evolution of the disease progression. We achieve such a classification by employing different rates of recovery of vulnerables vis-a-vis resilients. We obtain the relative fatality of these two sub-categories as a function of the percentages of the vulnerable and resilient populations, and the complex dependence on the rate of attainment of herd immunity. Our results quantify the adverse effects on the recovery rates of vulnerables in the course of attaining herd immunity. We find the important result that a slower attainment of HI is relatively less fatal. However, a slower progress towards HI could be complicated by many intervening factors.
+
+Changes
+
+- `how hard the evolution towards the desired herd immunity could be` → `how hard could the evolution towards the desired herd immunity be` (direct question ending in `?` requires subject-auxiliary inversion)
+- `life of the vulnerables` → `lives of the vulnerables` (noun number agreement with a plural group)
+- `cellular automata based` → `cellular automata-based` (hyphen required in compound modifier before a noun)
+- `Implementation ... require` → `Implementation ... requires` (singular head subject "Implementation" takes a singular verb)
+- `our main objective are` → `our main objective is` (singular subject "objective" takes singular verb "is")
+- `gather understanding` → `gather an understanding` (missing indefinite article before "understanding of...")
+- `dependence of outcome` → `dependence of the outcome` (missing definite article for countable singular noun "outcome")
+- `two category-` → `two categories:` (plural noun needed after "two"; colon replaces malformed hyphen before an enumerated list)
+- `study dynamical evolution` → `study the dynamical evolution` (missing definite article before "dynamical evolution of...")
+- `different rate of recovery` → `different rates of recovery` ("different" comparing two groups requires plural "rates")
+- `as function of` → `as a function of` (missing indefinite article in standard mathematical idiom)
+- `vulnerable and resilient population` → `vulnerable and resilient populations` (plural noun required when referring to two distinct sub-populations)
+- `attaining the herd immunity` → `attaining herd immunity` (uncountable general term "herd immunity" does not take "the")
+- `attainment of the HI` → `attainment of HI` (abbreviation for uncountable "herd immunity" does not take "the")
+- `relative less fatal` → `relatively less fatal` (adverb needed to modify the adjective phrase "less fatal")
+
+Suggestions not applied (kept as written to preserve your voice)
+
+1. "We essentially ask the question: how hard could the evolution towards the desired herd immunity be on the lives of the vulnerables?" — In formal epidemiology and physics papers, nominalized adjectives like "vulnerables" and "resilients" can catch reviewers' eyes when first introduced outside a definition. Because you define them explicitly as your two compartment names later in the abstract, keeping them is fine, or you could use "vulnerable individuals" in this opening question before introducing the compartment labels.
+2. "We obtain the relative fatality of these two sub-categories as a function of the percentages of the vulnerable and resilient populations, and the complex dependence on the rate of attainment of herd immunity." — The second object ("and the complex dependence...") sits slightly loosely alongside "the relative fatality... as a function of..."; if you mean both variables are arguments of that function, writing "...and of the rate of attainment of herd immunity" makes the mathematical relationship tighter.
+3. "Our results quantify the adverse effects on the recovery rates of vulnerables in the course of attaining herd immunity." — Earlier you state that different recovery rates are an input assumption used to classify the compartments, whereas here "adverse effects on the recovery rates" reads as if the recovery rate itself changes as an output (or perhaps you mean survival or fatality of vulnerables). Double-check that "recovery rates" here matches your model's actual output variable.

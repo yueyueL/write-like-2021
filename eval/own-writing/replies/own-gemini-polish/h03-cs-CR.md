@@ -1,0 +1,17 @@
+Option 1: Academic & Formal (Best for a conference paper or journal)
+
+> Historically, security was largely confined to the physical protection of tangible assets. Today, as human activity increasingly shifts to digital spaces, safeguarding virtual environments has become essential. Because the internet underpins nearly every facet of modern life, user privacy in cyberspace is constantly threatened; online activities are routinely monitored, tracked, and exposed to unauthorized data leaks. To enable secure web browsing, we developed Aranea, a router integrated with the Tor network. While Tor can be used for both legitimate and illicit purposes, it provides robust security and traffic anonymity by encrypting data, masking network traffic, and concealing a user's IP address, location, and identity. Our objective with Aranea is to establish an accessible hardware-level security bridge, allowing any user to browse the internet safely and anonymously without complex configuration.
+
+Option 2: Concise & Direct (Best if you have a strict word count)
+
+> Security once meant protecting physical assets, but the shift to a digital world demands robust virtual protection. As the internet mediates nearly every aspect of modern life, online privacy has eroded—browsing data is routinely monitored, tracked, and leaked without consent. To address this, we developed Aranea, a privacy-focused router integrated with the Tor network. Although Tor is dual-use, it ensures strong security and anonymity by encrypting data, obscuring network traffic, and hiding the user's IP address, location, and identity. Aranea acts as a seamless security bridge, enabling everyday users to browse the internet safely and anonymously.
+
+Option 3: Light Polish (Closest to your original phrasing, fixing grammar and flow)
+
+> There was a time when the word "security" was confined to the physical protection of valuable assets against external threats. Today, in an increasingly virtual world, protecting digital spaces has become equally necessary. Nearly every facet of modern life relies on the internet in one way or another. However, privacy in cyberspace is scarce; browsing data is frequently monitored, online activities are tracked, and personal information is leaked without consent. To enable secure browsing, we developed a router named Aranea that integrates with Tor. Although Tor can be used for both positive and negative purposes, it provides vital security and traffic anonymity by encrypting data, hiding network traffic, and concealing the user's location, identity, and IP address. By leveraging Tor, Aranea serves as an additional security bridge that allows anyone to simply and anonymously browse the internet.
+
+Key Improvements Made:
+
+- Technical Precision: Changed "relates to the browser Tor" to "integrated with the Tor network." Since Aranea is a router, it routes traffic through the Tor network rather than the desktop Tor Browser application itself. (If it specifically interacts with the browser software, you can swap "Tor network" back to "Tor").
+- Grammar & Articles: Fixed missing articles ("There was a time", "in a world"), subject-verb agreement ("it hides the network traffic"), and adverb forms ("simply browse" instead of "simple browse").
+- Academic Tone: Replaced informal phrases like "against all the odds", "and many more", and "each work we are doing" with precise academic phrasing ("tangible assets", "online activities", "dual-use").

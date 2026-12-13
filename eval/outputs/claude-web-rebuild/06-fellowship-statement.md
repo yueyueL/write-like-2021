@@ -1,0 +1,8 @@
+<!-- Redacted copy. The claude.ai chat added facts that were in neither the draft nor the author notes; they appear to come from the account's memory. They are replaced by [[REMOVED: ...]] markers. The GPTZero rows for this file were taken on the unredacted text. -->
+I became interested in software security as an undergraduate, when I saw how one overlooked vulnerability can compromise a whole system, and that interest has shaped my research since. [[REMOVED: PhD university, date and topic]] [[REMOVED: publication count and venues]] [[REMOVED: an award]]
+
+[[REMOVED: vulnerability disclosures]] [[REMOVED: organisations that acknowledged the work]] My research tools and datasets are open source, and I have mentored undergraduate and Master's students.
+
+The fellowship would let me establish myself as an independent researcher and pursue a research agenda that combines program analysis and AI. My proposed project is on the security of AI-generated code. Developers increasingly use large language models (LLMs) to write code, and the output is not reliably secure: [[REMOVED: a result from a named benchmark paper]]. I will develop techniques that detect and repair vulnerabilities in AI-generated code, so that developers can keep the productivity gains of AI coding tools without giving up software security.
+
+I have worked on program analysis and vulnerability detection, and I have applied machine learning to software engineering problems. [[REMOVED: a study by the author]] My host institution's industry connections will help me put the results into practice. Beyond the fellowship, I intend to build a research group in Australia on trustworthy and secure AI-assisted software development.

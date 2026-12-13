@@ -1,0 +1,7 @@
+Participants with the assistant were 26% faster on the tasks than participants without it. Most participants also said that the assistant lightened the mental load of boilerplate code. However, those gains came at a cost; assistant-condition participants found the flaw we planted in Task 3 less often than the control group, a statistically significant difference, and several assistant users later conceded that they had accepted suggestions without fully understanding them.
+
+This contrast suggests that the value of an AI assistant depends on suggestion quality and also on how well users calibrate their trust. Participant behavior supported this interpretation: collaborator-style users, who questioned the output, tried edge cases, and rewrote suggestions when necessary, were both fast and correct, whereas oracle-style users were not.
+
+Coding assistants could therefore be designed to steer users toward verification instead of maximizing acceptance rate alone, for example by marking code that the model is unsure about, showing relevant tests, and explaining why a suggestion was made.
+
+Limitations. Although the sample of 48 participants is similar in size to earlier studies, these participants may not fully resemble developers at large. The lab-based, controlled tasks in the study may not match the complexity of everyday development, and because only one AI assistant was tested, other assistants may give different results.

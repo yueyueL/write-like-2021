@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "write-like-2021",
+  "owner": {
+    "name": "yueyueL",
+    "url": "https://github.com/yueyueL"
+  },
+  "description": "Install Write Like 2021 as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "write-like-2021",
+      "source": "./",
+      "description": "Write academic English like papers published before AI writing tools, keeping every number, citation, and claim.",
+      "license": "MIT",
+      "keywords": [
+        "academic-writing",
+        "papers",
+        "grant-proposals",
+        "phrasebank",
+        "humanizer",
+        "latex",
+        "writing",
+        "editing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Background: Antimicrobial resistance (AMR) makes standard treatments for common bacterial infections less effective. Its burden in the community is still poorly characterized, particularly in low- and middle-income countries. We aimed to estimate the prevalence of antibiotic-resistant urinary tract infections (UTIs) among adult outpatients and to identify factors associated with them.
+
+Methods: This multicentre cross-sectional study took place in 14 primary care clinics between January 2022 and June 2023. Adults with suspected UTI (n = 2,318) provided urine samples for culture, and antimicrobial susceptibility testing followed EUCAST guidelines. We modelled multidrug resistance (MDR) with multivariable logistic regression to identify associated factors.
+
+Results: Most positive cultures (68.4%) grew Escherichia coli. Ciprofloxacin resistance was present in 41.2% of isolates, and 23.7% were MDR. MDR was significantly associated with antibiotic use in the previous three months (adjusted OR 2.31, 95% CI 1.74–3.06) and with recent hospitalization (adjusted OR 1.89, 95% CI 1.32–2.71). Resistance rates varied widely between clinics, which suggests that local prescribing practices influence resistance.
+
+Conclusions: Antimicrobial stewardship programs are needed in primary care. The factors associated with MDR and the differences between clinics indicate where interventions could be targeted. Stronger surveillance and more evidence-based prescribing should help limit AMR and preserve the effectiveness of existing antibiotics.

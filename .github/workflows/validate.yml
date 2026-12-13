@@ -1,0 +1,30 @@
+name: Check package
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile scripts
+        run: python3 -m py_compile scripts/scan.py scripts/gptzero_check.py scripts/validate.py scripts/build_dist.py eval/report.py eval/scan_all.py eval/browser-agent/kit_server.py eval/browser-agent/import_results.py eval/own-writing/make_drafts.py eval/own-writing/score.py eval/own-writing/extract.py eval/own-writing/run_api.py
+      - name: Check package files
+        run: python3 scripts/validate.py
+      - name: Scanner smoke test
+        run: python3 scripts/scan.py eval/samples/*.md > /dev/null
+      - name: Own-writing drafts are reproducible
+        run: |
+          python3 eval/own-writing/make_drafts.py > /dev/null
+          git diff --exit-code -- eval/own-writing/drafts eval/own-writing/answer-key.json
+      - name: Own-writing scorer smoke test
+        run: python3 eval/own-writing/score.py --no-write > /dev/null

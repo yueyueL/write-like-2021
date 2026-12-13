@@ -1,0 +1,770 @@
+{
+ "seed": "write-like-2021-own-writing-2026-12",
+ "source": "eval/human",
+ "texts": {
+  "h01-cs-CR": {
+   "words_original": 200,
+   "errors": [
+    {
+     "id": 1,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "mavlink is a lightweight communication",
+     "error_window": "mavlink is lightweight communication",
+     "sentence": "The MAVLink is lightweight communication protocol between Unmanned Aerial Vehicles (UAVs) and ground control stations (GCSs)."
+    },
+    {
+     "id": 2,
+     "type": "NN",
+     "original": "attacks",
+     "error": "attack",
+     "fixed_window": "to different attacks that result",
+     "error_window": "to different attack that result",
+     "sentence": "However, the MAVLink protocol is not secure and has several vulnerabilities to different attack that result in critical threats and safety concerns."
+    },
+    {
+     "id": 3,
+     "type": "PREP",
+     "original": "discuss",
+     "error": "discuss about",
+     "fixed_window": "paper we discuss the security",
+     "error_window": "paper we discuss about the security",
+     "sentence": "In this paper, we discuss about the security vulnerabilities of the MAVLink protocol and propose MAVSec, a security-integrated mechanism for MAVLink that leverages the use of encryption algorithms to ensure the protection of exchanged MAVLink messages between UAVs and GCSs."
+    },
+    {
+     "id": 4,
+     "type": "SVA",
+     "original": "has",
+     "error": "have",
+     "fixed_window": "that chacha20 has a better",
+     "error_window": "that chacha20 have a better",
+     "sentence": "The experimental results show that ChaCha20 have a better performance and is more efficient than other encryption algorithms."
+    }
+   ]
+  },
+  "h02-cs-CR": {
+   "words_original": 237,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "requires",
+     "error": "require",
+     "fixed_window": "intrusion detection requires datasets to",
+     "error_window": "intrusion detection require datasets to",
+     "sentence": "Most research in the area of intrusion detection require datasets to develop, evaluate or compare systems in one way or another."
+    },
+    {
+     "id": 2,
+     "type": "SVA",
+     "original": "has",
+     "error": "have",
+     "fixed_window": "this work has three core",
+     "error_window": "this work have three core",
+     "sentence": "This work have three core contribution areas."
+    },
+    {
+     "id": 3,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "we present a comprehensive survey",
+     "error_window": "we present comprehensive survey",
+     "sentence": "First, we present comprehensive survey on intrusion detection datasets."
+    },
+    {
+     "id": 4,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "datasets second the architecture of",
+     "error_window": "datasets second architecture of",
+     "sentence": "Second, architecture of ID2T is revised, improved and expanded."
+    },
+    {
+     "id": 5,
+     "type": "PREP",
+     "original": "enable ID2T to",
+     "error": "enable to",
+     "fixed_window": "architectural changes enable id2t to inject recent",
+     "error_window": "architectural changes enable to inject recent",
+     "sentence": "The architectural changes enable to inject recent and advanced attacks such as the widespread EternalBlue exploit or botnet communication patterns."
+    }
+   ]
+  },
+  "h03-cs-CR": {
+   "words_original": 212,
+   "errors": [
+    {
+     "id": 1,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "there was a time when",
+     "error_window": "there was time when",
+     "sentence": "There was time when the word security was only confined to the physical protection of things that were valuable which must be guarded against all the odds."
+    },
+    {
+     "id": 2,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "today in a world where",
+     "error_window": "today in world where",
+     "sentence": "Today, in world where people can do things virtually have emerged the necessity to protect the virtual world."
+    },
+    {
+     "id": 3,
+     "type": "SVA",
+     "original": "hides",
+     "error": "hide",
+     "fixed_window": "device it hides the network",
+     "error_window": "device it hide the network",
+     "sentence": "Tor encrypts data, it hides the location and identity of the user, it hides the IP address of the device, it hide the network traffic and many more."
+    },
+    {
+     "id": 4,
+     "type": "WFORM",
+     "original": "safely",
+     "error": "safe",
+     "fixed_window": "the internet safely in the",
+     "error_window": "the internet safe in the",
+     "sentence": "By using Tor browser each user can browse the internet safe in the cyber world."
+    },
+    {
+     "id": 5,
+     "type": "WFORM",
+     "original": "simply",
+     "error": "simple",
+     "fixed_window": "user can simply browse the",
+     "error_window": "user can simple browse the",
+     "sentence": "Our goal is to create an additional security bridge through the router Aranea for every user so that each user can simple browse the internet anonymously."
+    }
+   ]
+  },
+  "h04-cs-CR": {
+   "words_original": 237,
+   "errors": [
+    {
+     "id": 1,
+     "type": "PREP",
+     "original": "rely on",
+     "error": "rely in",
+     "fixed_window": "the attacks rely on the ability",
+     "error_window": "the attacks rely in the ability",
+     "sentence": "The attacks rely in the ability to misguide speculative execution, generally by exploiting the branch prediction structures, to execute a vulnerable code sequence speculatively."
+    },
+    {
+     "id": 2,
+     "type": "ART",
+     "original": "an",
+     "error": "",
+     "fixed_window": "targets of an indirect branch",
+     "error_window": "targets of indirect branch",
+     "sentence": "Specifically, CFI attempts to constrain the possible targets of indirect branch to a set of legal targets defined by a pre-calculated control-flow graph (CFG)."
+    },
+    {
+     "id": 3,
+     "type": "WFORM",
+     "original": "readily",
+     "error": "ready",
+     "fixed_window": "information becomes readily available through",
+     "error_window": "information becomes ready available through",
+     "sentence": "As CFI is being adopted by commodity software (e.g., Windows and Android) and commodity hardware (e.g., Intel's CET and ARM's BTI), the CFI information becomes ready available through the hardware CFI extensions."
+    },
+    {
+     "id": 4,
+     "type": "SVA",
+     "original": "ensures",
+     "error": "ensure",
+     "fixed_window": "defense speccfi ensures that control",
+     "error_window": "defense speccfi ensure that control",
+     "sentence": "Specifically, our proposed defense, SPECCFI, ensure that control flow instructions target legal destinations to constrain dangerous speculation on forward control-flow paths (indirect calls and branches)."
+    },
+    {
+     "id": 5,
+     "type": "PREP",
+     "original": "in terms of",
+     "error": "in term of",
+     "fixed_window": "overheads both in terms of performance and",
+     "error_window": "overheads both in term of performance and",
+     "sentence": "We show that SPECCFI results in small overheads both in term of performance and additional hardware complexity."
+    }
+   ]
+  },
+  "h05-cs-LG": {
+   "words_original": 195,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "has",
+     "error": "have",
+     "fixed_window": "human simulation has been widely",
+     "error_window": "human simulation have been widely",
+     "sentence": "Virtual Human Simulation have been widely used for different purposes, such as comfort or accessibility analysis."
+    },
+    {
+     "id": 2,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "we investigate the possibility of",
+     "error_window": "we investigate possibility of",
+     "sentence": "In this paper, we investigate possibility of using this type of technique to extend the training datasets of pedestrians to be used with machine learning techniques."
+    },
+    {
+     "id": 3,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "main goal is to verify",
+     "error_window": "main goal are to verify",
+     "sentence": "Our main goal are to verify if Computer Graphics (CG) images of virtual humans with a simplistic rendering can be efficient in order to augment datasets used for training machine learning methods."
+    },
+    {
+     "id": 4,
+     "type": "WFORM",
+     "original": "automatically",
+     "error": "automatic",
+     "fixed_window": "ground truth automatically generated can",
+     "error_window": "ground truth automatic generated can",
+     "sentence": "If CG images, which can have a ground truth automatic generated, can also be used as training in machine learning techniques for pedestrian detection and counting, it can certainly facilitate and optimize the whole process of event detection."
+    }
+   ]
+  },
+  "h06-cs-LG": {
+   "words_original": 198,
+   "errors": [
+    {
+     "id": 1,
+     "type": "PREP",
+     "original": "focus on",
+     "error": "focus in",
+     "fixed_window": "teachers we focus on consensus super",
+     "error_window": "teachers we focus in consensus super",
+     "sentence": "We focus in consensus super teaching."
+    },
+    {
+     "id": 2,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "jointly select a compact while",
+     "error_window": "jointly select compact while",
+     "sentence": "It aims at organizing distributed teachers to jointly select compact while informative training subset from data hosted by the teachers to make a learner learn better."
+    },
+    {
+     "id": 3,
+     "type": "NN",
+     "original": "perspectives",
+     "error": "perspective",
+     "fixed_window": "from three perspectives first the",
+     "error_window": "from three perspective first the",
+     "sentence": "The challenges arise from three perspective."
+    },
+    {
+     "id": 4,
+     "type": "SVA",
+     "original": "does",
+     "error": "do",
+     "fixed_window": "minlp which does not scale",
+     "error_window": "minlp which do not scale",
+     "sentence": "First, the state-of-the-art pool-based super teaching method applies mixed-integer non-linear programming (MINLP) which do not scale well to very large data sets."
+    }
+   ]
+  },
+  "h07-cs-LG": {
+   "words_original": 214,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "shares",
+     "error": "share",
+     "fixed_window": "agents it shares only model",
+     "error_window": "agents it share only model",
+     "sentence": "It share only model parameter updates for iterative aggregation at the server."
+    },
+    {
+     "id": 2,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "federated learning is vulnerable to",
+     "error_window": "federated learning are vulnerable to",
+     "sentence": "Although it is privacy-preserving by design, federated learning are vulnerable to noise corruption of local agents, as demonstrated in the previous study on adversarial data poisoning threat against federated learning systems."
+    },
+    {
+     "id": 3,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "jointly select a compact while",
+     "error_window": "jointly select compact while",
+     "sentence": "In the proposed collaborative machine teaching method, these trusted instances guide the distributed agents to jointly select compact while informative training subset from data hosted by their own."
+    },
+    {
+     "id": 4,
+     "type": "WFORM",
+     "original": "effectively",
+     "error": "effective",
+     "fixed_window": "set bugs effectively and suggest",
+     "error_window": "set bugs effective and suggest",
+     "sentence": "Experiments on toy and real data demonstrate that our approach can identify training set bugs effective and suggest appropriate changes to the labels."
+    },
+    {
+     "id": 5,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "algorithm is a step toward",
+     "error_window": "algorithm is step toward",
+     "sentence": "Our algorithm is step toward trustworthy machine learning."
+    }
+   ]
+  },
+  "h08-cs-LG": {
+   "words_original": 248,
+   "errors": [
+    {
+     "id": 1,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "to forecast the probability distribution",
+     "error_window": "to forecast probability distribution",
+     "sentence": "The problem is formulated as to forecast probability distribution of market price for each ad auction."
+    },
+    {
+     "id": 2,
+     "type": "NN",
+     "original": "researchers",
+     "error": "researcher",
+     "fixed_window": "mechanism many researchers have devoted",
+     "error_window": "mechanism many researcher have devoted",
+     "sentence": "With the consideration of the censorship issue which is caused by the second-price auction mechanism, many researcher have devoted their efforts on bid landscape forecasting by incorporating survival analysis from medical research field."
+    },
+    {
+     "id": 3,
+     "type": "PREP",
+     "original": "based on",
+     "error": "based in",
+     "fixed_window": "parameterized model based on some heuristic",
+     "error_window": "parameterized model based in some heuristic",
+     "sentence": "However, most existing solutions mainly focus on either counting-based statistics of the segmented sample clusters, or learning a parameterized model based in some heuristic assumptions of distribution forms."
+    },
+    {
+     "id": 4,
+     "type": "SVA",
+     "original": "combines",
+     "error": "combine",
+     "fixed_window": "model which combines deep learning",
+     "error_window": "model which combine deep learning",
+     "sentence": "In order to capture more sophisticated yet flexible patterns at fine-grained level of the data, we propose a Deep Landscape Forecasting (DLF) model which combine deep learning for probability distribution forecasting and survival analysis for censorship handling."
+    },
+    {
+     "id": 5,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "we utilize a recurrent neural",
+     "error_window": "we utilize recurrent neural",
+     "sentence": "Specifically, we utilize recurrent neural network to flexibly model the conditional winning probability w.r.t. each bid price."
+    },
+    {
+     "id": 6,
+     "type": "WFORM",
+     "original": "significantly",
+     "error": "significant",
+     "fixed_window": "our model significantly outperforms the",
+     "error_window": "our model significant outperforms the",
+     "sentence": "In the experiments over two large-scale real-world datasets, our model significant outperforms the state-of-the-art solutions under various metrics."
+    }
+   ]
+  },
+  "h09-cs-SE": {
+   "words_original": 216,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "code analysis is challenging the",
+     "error_window": "code analysis are challenging the",
+     "sentence": "Identifying dependency call graphs of multilanguage software systems using static code analysis are challenging."
+    },
+    {
+     "id": 2,
+     "type": "NN",
+     "original": "languages",
+     "error": "language",
+     "fixed_window": "the different languages used in",
+     "error_window": "the different language used in",
+     "sentence": "The different language used in developing today's systems often have different lexical, syntactical, and semantic rules that make thorough analysis difficult."
+    },
+    {
+     "id": 3,
+     "type": "PREP",
+     "original": "relying on",
+     "error": "relying in",
+     "fixed_window": "jsf while relying on frameworks e",
+     "error_window": "jsf while relying in frameworks e",
+     "sentence": "Then, we present solutions of these requirements to handle JEE applications, which combine server-side Java source code with a number of client-side Web dialects (e.g., JSP, JSF) while relying in frameworks (e.g., Web and EJB containers) that create hidden dependencies."
+    },
+    {
+     "id": 4,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "to build a dependency call",
+     "error_window": "to build dependency call",
+     "sentence": "Finally, we evaluate our implementations of the solutions by developing a set of tools to analyze JEE applications to build dependency call graph and by applying these tools on two sample JEE applications."
+    },
+    {
+     "id": 5,
+     "type": "WFORM",
+     "original": "indirectly",
+     "error": "indirect",
+     "fixed_window": "and thus indirectly that the",
+     "error_window": "and thus indirect that the",
+     "sentence": "Our evaluation shows that our tools can solve the identified challenges and improve the recall in the identification of multilanguage dependencies compared to standard JEE static code analysis and, thus, indirect that the proposed requirements are useful to build multilanguage static code analysis."
+    }
+   ]
+  },
+  "h10-cs-SE": {
+   "words_original": 201,
+   "errors": [
+    {
+     "id": 1,
+     "type": "PREP",
+     "original": "depend on",
+     "error": "depend of",
+     "fixed_window": "organizations highly depend on enterprise systems",
+     "error_window": "organizations highly depend of enterprise systems",
+     "sentence": "Organizations highly depend of enterprise systems (ES), which are unlikely to develop their full potential if end-users neglect system usage."
+    },
+    {
+     "id": 2,
+     "type": "NN",
+     "original": "factors",
+     "error": "factor",
+     "fixed_window": "to several factors on es",
+     "error_window": "to several factor on es",
+     "sentence": "Accordingly, organizations attempt to overcome barriers to end-user acceptance in the ES context, which can be attributed to several factor on ES, organizational, and end-user level."
+    },
+    {
+     "id": 3,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "study yields a synthesis of",
+     "error_window": "study yields synthesis of",
+     "sentence": "Our study yields synthesis of mechanics in clusters of system design, challenges, rewards, and user specifics as well as related dynamics."
+    },
+    {
+     "id": 4,
+     "type": "SVA",
+     "original": "reveals",
+     "error": "reveal",
+     "fixed_window": "our study reveals that gamification",
+     "error_window": "our study reveal that gamification",
+     "sentence": "While our study reveal that Gamification has potential for motivating ES users, future research should analyze concrete implementations of Gamification in ES contexts to investigate long-term effects."
+    }
+   ]
+  },
+  "h11-cs-SE": {
+   "words_original": 190,
+   "errors": [
+    {
+     "id": 1,
+     "type": "WFORM",
+     "original": "increasingly",
+     "error": "increasing",
+     "fixed_window": "which are increasingly based on",
+     "error_window": "which are increasing based on",
+     "sentence": "Technological advances regarding software integration processes have revolutionized the communication between government and society, which are increasing based on information and communication technologies (ICTs)."
+    },
+    {
+     "id": 2,
+     "type": "SVA",
+     "original": "has",
+     "error": "have",
+     "fixed_window": "architecture soa has emerged originating",
+     "error_window": "architecture soa have emerged originating",
+     "sentence": "Service-Oriented Architecture (SOA) have emerged originating new prospects for system integration within organizations and external partners, providing essential information for decision-making process."
+    },
+    {
+     "id": 3,
+     "type": "PREP",
+     "original": "at the same time",
+     "error": "in the same time",
+     "fixed_window": "taxpayers and at the same time allowing real-time",
+     "error_window": "taxpayers and in the same time allowing real-time",
+     "sentence": "Brazilian e-Government initiatives has introduced as a national electronic document model known as Electronic Transportation Knowledge (CT-e), looking for simplifying additional obligations of taxpayers and, in the same time, allowing real-time monitoring of cargo transportation services provided by the Revenue."
+    },
+    {
+     "id": 4,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "there is a major challenge",
+     "error_window": "there is major challenge",
+     "sentence": "Nonetheless, there is major challenge that prevents Transportation Management Systems (TMS) and Government to be benefited by this innovation, due to their distinct platforms and databases that prevent information exchange between them."
+    }
+   ]
+  },
+  "h12-cs-SE": {
+   "words_original": 182,
+   "errors": [
+    {
+     "id": 1,
+     "type": "PREP",
+     "original": "depend on",
+     "error": "depend of",
+     "fixed_window": "applications that depend on these evolving",
+     "error_window": "applications that depend of these evolving",
+     "sentence": "When the internals within the abstracted 'black box' become hidden and evolve, pitfalls emerge in the robustness of applications that depend of these evolving services."
+    },
+    {
+     "id": 2,
+     "type": "ART",
+     "original": "an",
+     "error": "",
+     "fixed_window": "proposal is an architectural tactic",
+     "error_window": "proposal is architectural tactic",
+     "sentence": "Our proposal is architectural tactic designed to improve intelligent service-dependent software robustness."
+    },
+    {
+     "id": 3,
+     "type": "SVA",
+     "original": "involves",
+     "error": "involve",
+     "fixed_window": "the tactic involves creating an",
+     "error_window": "the tactic involve creating an",
+     "sentence": "The tactic involve creating an application-specific benchmark dataset baselined against an intelligent service, enabling evolutionary behaviour changes to be mitigated."
+    },
+    {
+     "id": 4,
+     "type": "NN",
+     "original": "cases",
+     "error": "case",
+     "fixed_window": "2 461 cases of substantial",
+     "error_window": "2 461 case of substantial",
+     "sentence": "A technical evaluation of our implementation of this architecture demonstrates how the tactic can identify 1,054 cases of substantial confidence evolution and 2,461 case of substantial changes to response label sets using a dataset consisting of 331 images that evolve when sent to a service."
+    }
+   ]
+  },
+  "h13-q-bio-PE": {
+   "words_original": 197,
+   "errors": [
+    {
+     "id": 1,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "coupled to a population dynamical",
+     "error_window": "coupled to population dynamical",
+     "sentence": "Employing a kinematic flow field coupled to population dynamical model for plankton growth, we study the impact of an intermittent upwelling of nutrients on triggering harmful algal blooms (HABs)."
+    },
+    {
+     "id": 2,
+     "type": "WFORM",
+     "original": "widely",
+     "error": "wide",
+     "fixed_window": "it is widely believed that",
+     "error_window": "it is wide believed that",
+     "sentence": "Though it is wide believed that additional nutrients boost the formation of HABs or algal blooms in general, we show that the response of the plankton to nutrient plumes depends crucially on the mesoscale hydrodynamic flow structure."
+    },
+    {
+     "id": 3,
+     "type": "PREP",
+     "original": "depends on",
+     "error": "depends of",
+     "fixed_window": "either scenario depends on the relation",
+     "error_window": "either scenario depends of the relation",
+     "sentence": "The occurrence of either scenario depends of the relation between the time scales of the vortex formation and nutrient upwelling as well as the time instants at which upwelling pulse occurs and how long do they last."
+    },
+    {
+     "id": 4,
+     "type": "NN",
+     "original": "responses",
+     "error": "response",
+     "fixed_window": "very different responses in plankton",
+     "error_window": "very different response in plankton",
+     "sentence": "We show that these two scenarios result in very different response in plankton dynamics which makes it very difficult to predict, whether nutrient upwelling will lead to a HAB or not."
+    }
+   ]
+  },
+  "h14-q-bio-PE": {
+   "words_original": 266,
+   "errors": [
+    {
+     "id": 1,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "to alleviate the spread of",
+     "error_window": "to alleviate spread of",
+     "sentence": "The \"New York State on Pause\" executive order came into effect on March 22 with the goal of ensuring adequate social distancing to alleviate spread of COVID-19."
+    },
+    {
+     "id": 2,
+     "type": "WFORM",
+     "original": "dramatically",
+     "error": "dramatic",
+     "fixed_window": "must increase dramatically if it",
+     "error_window": "must increase dramatic if it",
+     "sentence": "We find that testing capacity must increase dramatic if it is to counterbalance even relatively small relaxations in social distancing measures in the immediate post-Pause period."
+    },
+    {
+     "id": 3,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "total number of deaths by the end of september can reach",
+     "error_window": "total number of deaths by end of september can reach",
+     "sentence": "In particular, if the City performs 20,000 tests per day and relaxes the social distancing measures to the pre-Pause norms, then the total number of deaths by end of September can reach 250,000."
+    },
+    {
+     "id": 4,
+     "type": "NN",
+     "original": "tests",
+     "error": "test",
+     "fixed_window": "100 000 tests per day",
+     "error_window": "100 000 test per day",
+     "sentence": "By keeping the social distancing measures to somewhere halfway between the pre- and in-Pause norms and performing 100,000 test per day, the total number of deaths by the end of September can be kept at around 27,000."
+    },
+    {
+     "id": 5,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "if one is to suppress",
+     "error_window": "if one are to suppress",
+     "sentence": "Going back to the pre-Pause social distancing norms quickly must be accompanied by an exorbitant testing capacity, if one are to suppress excessive deaths."
+    },
+    {
+     "id": 6,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "the city is to go",
+     "error_window": "the city are to go",
+     "sentence": "If the City are to go back to the \"pre-Pause\" social distancing norms in the immediate post-Pause period and keep the total number of deaths by the end of September at around 35,000, then it should be performing 500,000 tests per day."
+    }
+   ]
+  },
+  "h15-q-bio-PE": {
+   "words_original": 248,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "requires",
+     "error": "require",
+     "fixed_window": "the disease requires a certain",
+     "error_window": "the disease require a certain",
+     "sentence": "Implementation of different strategies to counter the spread of the disease require a certain degree of quantitative understanding of the time dependence of the outcome."
+    },
+    {
+     "id": 2,
+     "type": "SVA",
+     "original": "is",
+     "error": "are",
+     "fixed_window": "main objective is to gather",
+     "error_window": "main objective are to gather",
+     "sentence": "In this paper, our main objective are to gather understanding of the dependence of outcome on the rate of progress of HI."
+    },
+    {
+     "id": 3,
+     "type": "NN",
+     "original": "categories",
+     "error": "category",
+     "fixed_window": "into two categories i vulnerables",
+     "error_window": "into two category i vulnerables",
+     "sentence": "We generalize the celebrated SIR model (Susceptible-Infected-Removed) by compartmentalizing the susceptible population into two category- (i) vulnerables and (ii) resilients, and study dynamical evolution of the disease progression."
+    },
+    {
+     "id": 4,
+     "type": "NN",
+     "original": "rates",
+     "error": "rate",
+     "fixed_window": "employing different rates of recovery",
+     "error_window": "employing different rate of recovery",
+     "sentence": "We achieve such a classification by employing different rate of recovery of vulnerables vis-a-vis resilients."
+    },
+    {
+     "id": 5,
+     "type": "ART",
+     "original": "a",
+     "error": "",
+     "fixed_window": "sub-categories as a function of",
+     "error_window": "sub-categories as function of",
+     "sentence": "We obtain the relative fatality of these two sub-categories as function of the percentages of the vulnerable and resilient population, and the complex dependence on the rate of attainment of herd immunity."
+    },
+    {
+     "id": 6,
+     "type": "WFORM",
+     "original": "relatively",
+     "error": "relative",
+     "fixed_window": "hi is relatively less fatal",
+     "error_window": "hi is relative less fatal",
+     "sentence": "We find the important result that a slower attainment of the HI is relative less fatal."
+    }
+   ]
+  },
+  "h16-q-bio-PE": {
+   "words_original": 246,
+   "errors": [
+    {
+     "id": 1,
+     "type": "SVA",
+     "original": "causes",
+     "error": "cause",
+     "fixed_window": "impact it causes on public",
+     "error_window": "impact it cause on public",
+     "sentence": "The current outbreak of the coronavirus disease 2019 (COVID-19) is an unprecedented example of how fast an infectious disease can spread around the globe (especially in urban areas) and the enormous impact it cause on public health and socio-economic activities."
+    },
+    {
+     "id": 2,
+     "type": "NN",
+     "original": "aspects",
+     "error": "aspect",
+     "fixed_window": "about different aspects of the",
+     "error_window": "about different aspect of the",
+     "sentence": "Despite the recent surge of investigations about different aspect of the COVID-19 pandemic, we still know little about the effects of city size on the propagation of this disease in urban areas."
+    },
+    {
+     "id": 3,
+     "type": "WFORM",
+     "original": "proportionally",
+     "error": "proportional",
+     "fixed_window": "towns are proportionally more affected",
+     "error_window": "towns are proportional more affected",
+     "sentence": "Our results indicate small towns are proportional more affected by COVID-19 during the initial spread of the disease, such that the cumulative numbers of cases and deaths per capita initially decrease with population size."
+    },
+    {
+     "id": 4,
+     "type": "ART",
+     "original": "the",
+     "error": "",
+     "fixed_window": "increase in the number of",
+     "error_window": "increase in number of",
+     "sentence": "However, during the long-term course of the pandemic, this urban advantage vanishes and large cities start to exhibit higher incidence of cases and deaths, such that every 1% rise in population is associated with a 0.14% increase in number of fatalities per capita after about four months since the first two daily deaths."
+    },
+    {
+     "id": 5,
+     "type": "NN",
+     "original": "patterns",
+     "error": "pattern",
+     "fixed_window": "that these patterns may be",
+     "error_window": "that these pattern may be",
+     "sentence": "We argue that these pattern may be related to the existence of proportionally more health infrastructure in the largest cities and a lower proportion of older adults in large urban areas."
+    }
+   ]
+  }
+ }
+}

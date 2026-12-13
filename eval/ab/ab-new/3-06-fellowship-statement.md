@@ -1,0 +1,5 @@
+I became interested in software security as an undergraduate, when I learned that a single overlooked vulnerability can compromise an entire system. During my PhD, I developed new techniques for detecting vulnerabilities in WebAssembly binaries and published the work at venues including ICSE, FSE, and USENIX Security.
+
+Industry partners have adopted my work on automated vulnerability detection, and I have released research tools and datasets as open source. I have mentored several undergraduate and Master's students, which has made me value training new researchers.
+
+This fellowship would let me establish myself as an independent researcher and pursue a research agenda that combines program analysis and artificial intelligence. I have worked on binary analysis and applied machine learning to software engineering problems. As large language models become part of software development workflows, my proposed research will develop techniques to detect and repair vulnerabilities in AI-generated code, so that AI can raise productivity without weakening software security.

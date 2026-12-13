@@ -1,0 +1,18 @@
+Standard Academic Polish (Recommended)
+
+> Federated learning performs distributed model training using local data hosted by participating agents, sharing only model parameter updates for iterative aggregation at a central server. Although privacy-preserving by design, federated learning remains vulnerable to noisy or corrupted local data, as demonstrated by previous studies on adversarial data poisoning threats. In fact, even a single corrupted agent can significantly bias model training. In this work, we propose a collaborative, privacy-preserving machine teaching paradigm with multiple distributed teachers to improve the robustness of federated training against local data corruption. We assume that each local agent (teacher) has the resources to verify a small portion of trusted instances, which alone would be insufficient for effective learning. In our proposed method, these trusted instances guide the distributed agents to jointly select a compact yet informative training subset from their own local datasets. Simultaneously, the agents learn to apply bounded perturbations to the selected instances to improve the test performance of the federated model despite corruption in the training data. Experiments on synthetic and real-world datasets demonstrate that our approach effectively identifies errors in the training set and suggests appropriate label corrections. Ultimately, our algorithm represents a step toward more trustworthy machine learning.
+
+Concise Version (For strict word/page limits, e.g., NeurIPS/ICML)
+
+> Federated learning enables distributed model training across local agents by sharing only parameter updates for iterative server aggregation. While privacy-preserving by design, it remains vulnerable to local data corruption and adversarial poisoning; even a single corrupted agent can bias the global model. To enhance robustness against local data corruption, we propose a collaborative, privacy-preserving machine teaching paradigm involving multiple distributed teachers. Assuming each agent can verify a small subset of trusted instances—insufficient for standalone training—our method uses these instances to guide agents in jointly selecting a compact, informative training subset from their local data. Simultaneously, agents learn to apply bounded modifications to selected instances, improving the global model's test performance despite corrupted training data. Experiments on synthetic and real-world datasets show that our approach effectively identifies training data errors and suggests accurate label corrections, advancing trustworthy machine learning.
+
+Key Improvements Made:
+
+- Subject-Verb Agreement: Corrected "It share" → "sharing", "federated learning are" → "federated learning remains", and "each local agent have" → "each local agent has".
+- Article & Plurality Fixes: Fixed "a small portions" → "a small portion", "select compact... subset" → "select a compact... subset", and "is step toward" → "represents a step toward".
+- Academic Terminology: Upgraded informal phrasing to standard ML terminology:
+    - "toy and real data" → "synthetic and real-world datasets"
+    - "changes of limited magnitudes" → "bounded perturbations" (or "bounded modifications" if changes apply strictly to labels rather than continuous features)
+    - "training set bugs" → "errors in the training set"
+    - "federally trained model" → "federated model" / "global model" ("federally" usually refers to a government)
+- Grammar & Idioms: Fixed "compact while informative" → "compact yet informative", "despite of" → "despite", and "effective" (adjective) → "effectively" (adverb).

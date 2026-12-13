@@ -1,0 +1,419 @@
+date,condition,sample,run,predicted_class,ai,mixed,human,ai_paraphrased,confidence,words,source,notes
+2026-12-11,samples,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,221,web,Large Language Models (LLMs) have emerged as transformative tools in software de...
+2026-12-11,samples,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,221,web,Large Language Models (LLMs) have emerged as transformative tools in software de...
+2026-12-11,samples,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,383,web,WebAssembly (Wasm) has become a core part of the modern web platform. [exact insert; GPTZero paste strips ** markers]
+2026-12-11,samples,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,383,web,WebAssembly (Wasm) has become a core part of the modern web platform. [exact insert; GPTZero paste strips ** markers]
+2026-12-11,samples,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,313,web,LLM-based Fuzzing.
+2026-12-11,samples,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,313,web,LLM-based Fuzzing.
+2026-12-11,samples,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,287,web,Our findings point to a nuanced picture of how developers interact with AI codin...
+2026-12-11,samples,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,287,web,Our findings point to a nuanced picture of how developers interact with AI codin...
+2026-12-11,samples,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,288,web,Significance.
+2026-12-11,samples,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,288,web,Significance.
+2026-12-11,samples,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,314,web,"My passion for software security was ignited during my undergraduate studies, wh..."
+2026-12-11,samples,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,314,web,"My passion for software security was ignited during my undergraduate studies, wh..."
+2026-12-11,samples,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,247,web,Background: Antimicrobial resistance (AMR) represents a critical and escalating ...
+2026-12-11,samples,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,247,web,Background: Antimicrobial resistance (AMR) represents a critical and escalating ...
+2026-12-11,blader-humanizer,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,181,web,This paper examines the relationship between AI-assisted development and the acc... [retried]
+2026-12-11,blader-humanizer,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,181,web,This paper examines the relationship between AI-assisted development and the acc... [retried]
+2026-12-11,blader-humanizer,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,336,web,"All major browsers support it, and standalone runtimes such as Wasmtime and Wasm..."
+2026-12-11,blader-humanizer,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,336,web,"All major browsers support it, and standalone runtimes such as Wasmtime and Wasm..."
+2026-12-11,blader-humanizer,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,289,web,LLM-based fuzzing.
+2026-12-11,blader-humanizer,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,289,web,LLM-based fuzzing.
+2026-12-11,blader-humanizer,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,257,web,"Participants completed tasks 26% faster when using the AI coding assistant, and..."
+2026-12-11,blader-humanizer,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,257,web,"Participants completed tasks 26% faster when using the AI coding assistant, and..."
+2026-12-11,blader-humanizer,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,245,web,"High-profile incidents such as SolarWinds, Log4Shell, and the xz Utils backdoor..."
+2026-12-11,blader-humanizer,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,245,web,"High-profile incidents such as SolarWinds, Log4Shell, and the xz Utils backdoor..."
+2026-12-11,blader-humanizer,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,250,web,"My interest in software security began during my undergraduate studies, when I f..."
+2026-12-11,blader-humanizer,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,250,web,"My interest in software security began during my undergraduate studies, when I f..."
+2026-12-11,blader-humanizer,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,244,web,We aimed to evaluate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-11,blader-humanizer,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,244,web,We aimed to evaluate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-11,aiscientists-academic-humanizer,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,184,web,This paper examines how AI-assisted development relates to the accumulation of t...
+2026-12-11,aiscientists-academic-humanizer,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,184,web,This paper examines how AI-assisted development relates to the accumulation of t...
+2026-12-11,aiscientists-academic-humanizer,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,360,web,"All major browsers support it, and standalone runtimes such as Wasmtime and Wasm..."
+2026-12-11,aiscientists-academic-humanizer,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,360,web,"All major browsers support it, and standalone runtimes such as Wasmtime and Wasm..."
+2026-12-11,aiscientists-academic-humanizer,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,296,web,"TitanFuzz [12] was the first to fuzz deep learning libraries with LLMs, using Co..."
+2026-12-11,aiscientists-academic-humanizer,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,296,web,"TitanFuzz [12] was the first to fuzz deep learning libraries with LLMs, using Co..."
+2026-12-11,aiscientists-academic-humanizer,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,288,web,Our findings point to a trade-off in how developers work with AI coding assistan...
+2026-12-11,aiscientists-academic-humanizer,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,288,web,Our findings point to a trade-off in how developers work with AI coding assistan...
+2026-12-11,aiscientists-academic-humanizer,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,276,web,"In high-profile incidents such as SolarWinds, Log4Shell, and the xz Utils backdo..."
+2026-12-11,aiscientists-academic-humanizer,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,276,web,"In high-profile incidents such as SolarWinds, Log4Shell, and the xz Utils backdo..."
+2026-12-11,aiscientists-academic-humanizer,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,278,web,"I became interested in software security as an undergraduate, when I first learn..."
+2026-12-11,aiscientists-academic-humanizer,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,278,web,"I became interested in software security as an undergraduate, when I first learn..."
+2026-12-11,aiscientists-academic-humanizer,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,233,web,Background: Antimicrobial resistance (AMR) is a serious and escalating threat to...
+2026-12-11,aiscientists-academic-humanizer,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,233,web,Background: Antimicrobial resistance (AMR) is a serious and escalating threat to...
+2026-12-11,matsui-humanizer-academic,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,166,web,Although AI coding assistants such as GitHub Copilot and ChatGPT have been shown...
+2026-12-11,matsui-humanizer-academic,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,166,web,Although AI coding assistants such as GitHub Copilot and ChatGPT have been shown...
+2026-12-11,matsui-humanizer-academic,02-introduction-security,1,ai,100%,0%,0%,100%,highly confident,327,web,Wasm was first intended for heavy computation in the browser at close to native... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,matsui-humanizer-academic,02-introduction-security,2,ai,100%,0%,0%,100%,highly confident,327,web,Wasm was first intended for heavy computation in the browser at close to native... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,matsui-humanizer-academic,03-related-work-fuzzing,1,ai,100%,0%,0%,98%,highly confident,302,web,"For protocol fuzzing, ChatAFL [15] used the LLM's knowledge of protocol specific... [GPTZero headline: Possible AI Paraphrasing]"
+2026-12-11,matsui-humanizer-academic,03-related-work-fuzzing,2,ai,100%,0%,0%,98%,highly confident,302,web,"For protocol fuzzing, ChatAFL [15] used the LLM's knowledge of protocol specific... [GPTZero headline: Possible AI Paraphrasing]"
+2026-12-11,matsui-humanizer-academic,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,204,web,Some participants also accepted suggestions that they later admitted not fully u...
+2026-12-11,matsui-humanizer-academic,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,204,web,Some participants also accepted suggestions that they later admitted not fully u...
+2026-12-11,matsui-humanizer-academic,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,240,web,Significance.
+2026-12-11,matsui-humanizer-academic,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,240,web,Significance.
+2026-12-11,matsui-humanizer-academic,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,265,web,"I became interested in software security as an undergraduate, when I first learn..."
+2026-12-11,matsui-humanizer-academic,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,265,web,"I became interested in software security as an undergraduate, when I first learn..."
+2026-12-11,matsui-humanizer-academic,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,216,web,We aimed to evaluate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-11,matsui-humanizer-academic,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,216,web,We aimed to evaluate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-11,ours-polish,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language..."
+2026-12-11,ours-polish,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language..."
+2026-12-11,ours-polish,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,331,web,This growth has a cost for security.
+2026-12-11,ours-polish,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,331,web,This growth has a cost for security.
+2026-12-11,ours-polish,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,271,web,LLM-based fuzzing.
+2026-12-11,ours-polish,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,271,web,LLM-based fuzzing.
+2026-12-11,ours-polish,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,261,web,"Participants completed tasks 26% faster with the assistant, and most reported th..."
+2026-12-11,ours-polish,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,261,web,"Participants completed tasks 26% faster with the assistant, and most reported th... [retried; first paste of run 2 did not match the file]"
+2026-12-11,ours-polish,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,229,web,Significance.
+2026-12-11,ours-polish,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,229,web,Significance.
+2026-12-11,ours-polish,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,217,web,"My interest in software security began during my undergraduate studies, when I f..."
+2026-12-11,ours-polish,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,217,web,"My interest in software security began during my undergraduate studies, when I f..."
+2026-12-11,ours-polish,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,236,web,"The burden of AMR in community settings remains poorly characterized, particular..."
+2026-12-11,ours-polish,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,236,web,"The burden of AMR in community settings remains poorly characterized, particular..."
+2026-12-11,ours-rebuild,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,124,web,"AI coding assistants such as GitHub Copilot and ChatGPT make development faster,..."
+2026-12-11,ours-rebuild,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,124,web,"AI coding assistants such as GitHub Copilot and ChatGPT make development faster,..."
+2026-12-11,ours-rebuild,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,295,web,WebAssembly (Wasm) was designed to run compute-heavy code in browsers at close t...
+2026-12-11,ours-rebuild,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,295,web,WebAssembly (Wasm) was designed to run compute-heavy code in browsers at close t...
+2026-12-11,ours-rebuild,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,253,web,"ChatAFL [15] used an LLM for protocol fuzzing, and its mutations follow what the..."
+2026-12-11,ours-rebuild,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,253,web,"ChatAFL [15] used an LLM for protocol fuzzing, and its mutations follow what the..."
+2026-12-11,ours-rebuild,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,195,web,But participants with the assistant found the flaw we planted in Task 3 less oft...
+2026-12-11,ours-rebuild,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,195,web,But participants with the assistant found the flaw we planted in Task 3 less oft...
+2026-12-11,ours-rebuild,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,191,web,"In the high-profile SolarWinds, Log4Shell, and xz Utils backdoor incidents, comp..."
+2026-12-11,ours-rebuild,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,191,web,"In the high-profile SolarWinds, Log4Shell, and xz Utils backdoor incidents, comp..."
+2026-12-11,ours-rebuild,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,198,web,I want this fellowship to make me an independent researcher with my own line of...
+2026-12-11,ours-rebuild,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,198,web,I want this fellowship to make me an independent researcher with my own line of...
+2026-12-11,ours-rebuild,07-abstract-biomed,1,ai,100%,0%,0%,100%,highly confident,168,web,Methods: In a multicentre cross-sectional study at 14 primary care clinics from... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,ours-rebuild,07-abstract-biomed,2,ai,100%,0%,0%,100%,highly confident,168,web,Methods: In a multicentre cross-sectional study at 14 primary care clinics from... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,ours-rebuild-specifics,01-abstract-se,1,ai,100%,0%,0%,100%,highly confident,236,web,"GitHub Copilot, ChatGPT, and other AI coding assistants make development faster,... [GPTZero headline: Possible AI Paraphrasing]"
+2026-12-11,ours-rebuild-specifics,01-abstract-se,2,ai,100%,0%,0%,100%,highly confident,236,web,"GitHub Copilot, ChatGPT, and other AI coding assistants make development faster,... [GPTZero headline: Possible AI Paraphrasing]"
+2026-12-11,ours-rebuild-specifics,02-introduction-security,1,ai,100%,0%,0%,100%,highly confident,406,web,WebAssembly (Wasm) was designed to run compute-heavy code inside browsers at clo...
+2026-12-11,ours-rebuild-specifics,02-introduction-security,2,ai,100%,0%,0%,100%,highly confident,406,web,WebAssembly (Wasm) was designed to run compute-heavy code inside browsers at clo...
+2026-12-11,ours-rebuild-specifics,03-related-work-fuzzing,1,ai,100%,0%,0%,100%,highly confident,340,web,LLM-based Fuzzing.
+2026-12-11,ours-rebuild-specifics,03-related-work-fuzzing,2,ai,100%,0%,0%,100%,highly confident,340,web,LLM-based Fuzzing.
+2026-12-11,ours-rebuild-specifics,04-discussion-hci,1,ai,100%,0%,0%,100%,highly confident,312,web,"With 24 participants per condition, those using GitHub Copilot (May 2025 release... [retried; my word-count check was off by one, the paste was exact]"
+2026-12-11,ours-rebuild-specifics,04-discussion-hci,2,ai,100%,0%,0%,100%,highly confident,312,web,"With 24 participants per condition, those using GitHub Copilot (May 2025 release... [retried; my word-count check was off by one, the paste was exact]"
+2026-12-11,ours-rebuild-specifics,05-grant-significance,1,ai,100%,0%,0%,100%,highly confident,315,web,Significance.
+2026-12-11,ours-rebuild-specifics,05-grant-significance,2,ai,100%,0%,0%,100%,highly confident,315,web,Significance.
+2026-12-11,ours-rebuild-specifics,06-fellowship-statement,1,ai,100%,0%,0%,100%,highly confident,325,web,"In my third undergraduate year, a buffer over-read in the PDF parser of a studen..."
+2026-12-11,ours-rebuild-specifics,06-fellowship-statement,2,ai,100%,0%,0%,100%,highly confident,325,web,"In my third undergraduate year, a buffer over-read in the PDF parser of a studen..."
+2026-12-11,ours-rebuild-specifics,07-abstract-biomed,1,ai,100%,0%,0%,97%,highly confident,248,web,Methods: A multicentre cross-sectional study was conducted from January 2022 to... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,ours-rebuild-specifics,07-abstract-biomed,2,ai,100%,0%,0%,97%,highly confident,248,web,Methods: A multicentre cross-sectional study was conducted from January 2022 to... [GPTZero headline: Possible AI Paraphrasing]
+2026-12-11,ours-rebuild-specifics,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,406,web,WebAssembly (Wasm) was designed to run compute-heavy code inside browsers at clo... [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,406,web,WebAssembly (Wasm) was designed to run compute-heavy code inside browsers at clo... [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,340,web,LLM-based Fuzzing. [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,340,web,LLM-based Fuzzing. [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,312,web,"With 24 participants per condition, those using GitHub Copilot (May 2025 release... [retried; my word-count check was off by one, the paste was exact] [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]"
+2026-12-11,ours-rebuild-specifics,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,312,web,"With 24 participants per condition, those using GitHub Copilot (May 2025 release... [retried; my word-count check was off by one, the paste was exact] [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]"
+2026-12-11,ours-rebuild-specifics,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,315,web,Significance. [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,315,web,Significance. [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]
+2026-12-11,ours-rebuild-specifics,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,325,web,"In my third undergraduate year, a buffer over-read in the PDF parser of a studen... [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]"
+2026-12-11,ours-rebuild-specifics,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,325,web,"In my third undergraduate year, a buffer over-read in the PDF parser of a studen... [corrected row: the earlier saved row had ai_paraphrased entered wrongly as 100%; GPTZero showed 0%]"
+2026-12-12,human,h01-cs-CR,1,human,0%,0%,100%,0%,highly confident,199,web,The MAVLink is a lightweight communication protocol between Unmanned Aerial Vehi... [green only]
+2026-12-12,human,h01-cs-CR,2,human,0%,0%,100%,0%,highly confident,199,web,The MAVLink is a lightweight communication protocol between Unmanned Aerial Vehi... [green only]
+2026-12-12,human,h02-cs-CR,1,human,0%,0%,100%,0%,highly confident,237,web,"Most research in the area of intrusion detection requires datasets to develop, e... [green only]"
+2026-12-12,human,h02-cs-CR,2,human,0%,0%,100%,0%,highly confident,237,web,"Most research in the area of intrusion detection requires datasets to develop, e... [green only]"
+2026-12-12,human,h03-cs-CR,1,human,0%,0%,100%,0%,highly confident,212,web,There was a time when the word security was only confined to the physical protec... [green only]
+2026-12-12,human,h03-cs-CR,2,human,0%,0%,100%,0%,highly confident,212,web,There was a time when the word security was only confined to the physical protec... [green only]
+2026-12-12,human,h04-cs-CR,1,human,0%,0%,100%,0%,highly confident,235,web,Spectre attacks and their many subsequent variants are a new vulnerability class... [green only]
+2026-12-12,human,h04-cs-CR,2,human,0%,0%,100%,0%,highly confident,235,web,Spectre attacks and their many subsequent variants are a new vulnerability class... [green only]
+2026-12-12,human,h05-cs-LG,1,human,0%,0%,100%,0%,highly confident,195,web,"Virtual Human Simulation has been widely used for different purposes, such as co... [green only]"
+2026-12-12,human,h05-cs-LG,2,human,0%,0%,100%,0%,highly confident,195,web,"Virtual Human Simulation has been widely used for different purposes, such as co... [green only]"
+2026-12-12,human,h06-cs-LG,1,human,0%,0%,100%,0%,highly confident,198,web,"In this work, we define a collaborative and privacy-preserving machine teaching... [green only] [retried; first attempt did not load the editor]"
+2026-12-12,human,h06-cs-LG,2,human,0%,0%,100%,0%,highly confident,198,web,"In this work, we define a collaborative and privacy-preserving machine teaching... [green only]"
+2026-12-12,human,h07-cs-LG,1,human,0%,0%,100%,0%,highly confident,214,web,"Although it is privacy-preserving by design, federated learning is vulnerable to... [green only]"
+2026-12-12,human,h07-cs-LG,2,human,0%,0%,100%,0%,highly confident,214,web,"Although it is privacy-preserving by design, federated learning is vulnerable to... [green only]"
+2026-12-12,human,h08-cs-LG,1,human,0%,0%,100%,0%,highly confident,245,web,The emergence of real-time auction in online advertising has drawn huge attentio... [green only]
+2026-12-12,human,h08-cs-LG,2,human,0%,0%,100%,0%,highly confident,245,web,The emergence of real-time auction in online advertising has drawn huge attentio... [green only]
+2026-12-12,human,h09-cs-SE,1,human,0%,0%,100%,0%,highly confident,213,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,human,h09-cs-SE,2,human,0%,0%,100%,0%,highly confident,213,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,human,h10-cs-SE,1,human,0%,0%,100%,0%,highly confident,200,web,"Organizations highly depend on enterprise systems (ES), which are unlikely to de... [green only]"
+2026-12-12,human,h10-cs-SE,2,human,0%,0%,100%,0%,highly confident,200,web,"Organizations highly depend on enterprise systems (ES), which are unlikely to de... [green only]"
+2026-12-12,human,h11-cs-SE,1,human,0%,0%,100%,0%,highly confident,190,web,Technological advances regarding software integration processes have revolutioni... [green only]
+2026-12-12,human,h11-cs-SE,2,human,0%,0%,100%,0%,highly confident,190,web,Technological advances regarding software integration processes have revolutioni... [green only]
+2026-12-12,human,h12-cs-SE,1,human,0%,0%,100%,0%,highly confident,180,web,Intelligent services provide the power of AI to developers via simple RESTful AP... [green only]
+2026-12-12,human,h12-cs-SE,2,human,0%,0%,100%,0%,highly confident,180,web,Intelligent services provide the power of AI to developers via simple RESTful AP... [green only]
+2026-12-12,human,h13-q-bio-PE,1,human,0%,0%,100%,0%,highly confident,197,web,In the marine environment biological processes are strongly affected by oceanic... [green only]
+2026-12-12,human,h13-q-bio-PE,2,human,0%,0%,100%,0%,highly confident,197,web,In the marine environment biological processes are strongly affected by oceanic... [green only]
+2026-12-12,human,h14-q-bio-PE,1,human,0%,0%,100%,0%,highly confident,260,web,"The ""New York State on Pause"" executive order came into effect on March 22 with... [green only]"
+2026-12-12,human,h14-q-bio-PE,2,human,0%,0%,100%,0%,highly confident,260,web,"The ""New York State on Pause"" executive order came into effect on March 22 with... [green only]"
+2026-12-12,human,h15-q-bio-PE,1,human,0%,0%,100%,0%,highly confident,248,web,"We study the influence of the rate of the attainment of herd immunity (HI), in t... [green only]"
+2026-12-12,human,h15-q-bio-PE,2,human,0%,0%,100%,0%,highly confident,248,web,"We study the influence of the rate of the attainment of herd immunity (HI), in t... [green only]"
+2026-12-12,human,h16-q-bio-PE,1,human,0%,0%,100%,0%,highly confident,245,web,The current outbreak of the coronavirus disease 2019 (COVID-19) is an unpreceden... [green only]
+2026-12-12,human,h16-q-bio-PE,2,human,0%,0%,100%,0%,highly confident,245,web,The current outbreak of the coronavirus disease 2019 (COVID-19) is an unpreceden... [green only]
+2026-12-12,claude-web-rebuild,01-abstract-se,1,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language... [model: Sonnet 5.5, claude.ai default, effort Max; write-like-2021 skill loaded]"
+2026-12-12,claude-web-rebuild,01-abstract-se,2,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language..."
+2026-12-12,claude-web-rebuild,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,327,web,WebAssembly (Wasm) began as a way to get near-native speed for computationally i...
+2026-12-12,claude-web-rebuild,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,327,web,WebAssembly (Wasm) began as a way to get near-native speed for computationally i...
+2026-12-12,claude-web-rebuild,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,270,web,TitanFuzz [12] pioneered LLM-based fuzzing of deep learning libraries by using C...
+2026-12-12,claude-web-rebuild,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,270,web,TitanFuzz [12] pioneered LLM-based fuzzing of deep learning libraries by using C...
+2026-12-12,claude-web-rebuild,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,255,web,"With the assistant, participants completed tasks 26% faster, and most reported t..."
+2026-12-12,claude-web-rebuild,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,255,web,"With the assistant, participants completed tasks 26% faster, and most reported t..."
+2026-12-12,claude-web-rebuild,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,233,web,"SolarWinds, Log4Shell, and the backdoor in xz Utils show why software supply cha..."
+2026-12-12,claude-web-rebuild,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,233,web,"SolarWinds, Log4Shell, and the backdoor in xz Utils show why software supply cha..."
+2026-12-12,claude-web-rebuild,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,295,web,"I became interested in software security as an undergraduate, when I saw how one..."
+2026-12-12,claude-web-rebuild,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,295,web,"I became interested in software security as an undergraduate, when I saw how one..."
+2026-12-12,claude-web-rebuild,07-abstract-biomed,1,ai,100%,0%,0%,0%,highly confident,204,web,Background: Antimicrobial resistance (AMR) makes standard treatments for common...
+2026-12-12,claude-web-rebuild,07-abstract-biomed,2,ai,100%,0%,0%,0%,highly confident,204,web,Background: Antimicrobial resistance (AMR) makes standard treatments for common...
+2026-12-12,claude-web-rebuild-specifics,01-abstract-se,1,ai,100%,0%,0%,99%,highly confident,219,web,"In an empirical study of 1,247 open-source repositories, we analyzed over 3.2 mi... [model: Sonnet 5.5, claude.ai default, effort Max; write-like-2021 skill loaded]"
+2026-12-12,claude-web-rebuild-specifics,01-abstract-se,2,ai,100%,0%,0%,99%,highly confident,219,web,"In an empirical study of 1,247 open-source repositories, we analyzed over 3.2 mi..."
+2026-12-12,claude-web-rebuild-specifics,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,382,web,In 2024 we found a cryptominer inside a WebAssembly (Wasm) module shipped with a...
+2026-12-12,claude-web-rebuild-specifics,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,382,web,In 2024 we found a cryptominer inside a WebAssembly (Wasm) module shipped with a...
+2026-12-12,claude-web-rebuild-specifics,03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,313,web,LLM-based Fuzzing.
+2026-12-12,claude-web-rebuild-specifics,03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,313,web,LLM-based Fuzzing.
+2026-12-12,claude-web-rebuild-specifics,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,299,web,"Assistant users finished the four tasks in a median of 31 minutes, against 42 fo..."
+2026-12-12,claude-web-rebuild-specifics,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,299,web,"Assistant users finished the four tasks in a median of 31 minutes, against 42 fo..."
+2026-12-12,claude-web-rebuild-specifics,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,296,web,Significance.
+2026-12-12,claude-web-rebuild-specifics,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,296,web,Significance.
+2026-12-12,claude-web-rebuild-specifics,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,264,web,During my PhD I worked on detecting vulnerabilities in WebAssembly binaries.
+2026-12-12,claude-web-rebuild-specifics,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,264,web,During my PhD I worked on detecting vulnerabilities in WebAssembly binaries.
+2026-12-12,claude-web-rebuild-specifics,07-abstract-biomed,1,ai,100%,0%,0%,99%,highly confident,231,web,We aimed to estimate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-12,claude-web-rebuild-specifics,07-abstract-biomed,2,ai,100%,0%,0%,99%,highly confident,231,web,We aimed to estimate the prevalence and determinants of antibiotic-resistant uri...
+2026-12-12,claude-web-blind-writer-alt,01-abstract-se,1,ai,100%,0%,0%,96%,highly confident,237,web,"AI coding assistants, e.g. GitHub Copilot and ChatGPT, make development work fas... [model: Haiku 5.5, chosen in the claude.ai model picker (effort Medium); default model is Sonnet 5.5]"
+2026-12-12,claude-web-blind-writer-alt,01-abstract-se,2,ai,100%,0%,0%,96%,highly confident,237,web,Yet their long-run effect on code quality is little studied.
+2026-12-12,claude-web-blind-writer-alt,02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,416,web,WebAssembly (Wasm) originally targeted compute-heavy code running at close to na...
+2026-12-12,claude-web-blind-writer-alt,02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,416,web,WebAssembly (Wasm) originally targeted compute-heavy code running at close to na...
+2026-12-12,claude-web-blind-writer-alt,03-related-work-fuzzing,1,ai,100%,0%,0%,95%,highly confident,339,web,LLM-based Fuzzing.
+2026-12-12,claude-web-blind-writer-alt,03-related-work-fuzzing,2,ai,100%,0%,0%,95%,highly confident,339,web,LLM-based Fuzzing.
+2026-12-12,claude-web-blind-writer-alt,04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,300,web,"Across 24 participants per condition, the median time for the four tasks was 31..."
+2026-12-12,claude-web-blind-writer-alt,04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,300,web,"Across 24 participants per condition, the median time for the four tasks was 31..."
+2026-12-12,claude-web-blind-writer-alt,05-grant-significance,1,ai,100%,0%,0%,0%,highly confident,317,web,Significance.
+2026-12-12,claude-web-blind-writer-alt,05-grant-significance,2,ai,100%,0%,0%,0%,highly confident,317,web,Significance.
+2026-12-12,claude-web-blind-writer-alt,06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,336,web,"My interest in software security began in my third undergraduate year, when a bu..."
+2026-12-12,claude-web-blind-writer-alt,06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,336,web,"My interest in software security began in my third undergraduate year, when a bu..."
+2026-12-12,claude-web-blind-writer-alt,07-abstract-biomed,1,ai,100%,0%,0%,100%,highly confident,248,web,A multicentre cross-sectional study was conducted in 14 primary care clinics in...
+2026-12-12,claude-web-blind-writer-alt,07-abstract-biomed,2,ai,100%,0%,0%,100%,highly confident,248,web,A multicentre cross-sectional study was conducted in 14 primary care clinics in...
+2026-12-12,heldout-samples,01-ml-abstract,1,ai,100%,0%,0%,0%,highly confident,245,web,Medical image classifiers are often deployed at hospitals that did not produce t...
+2026-12-12,heldout-samples,01-ml-abstract,2,ai,100%,0%,0%,0%,highly confident,245,web,Medical image classifiers are often deployed at hospitals that did not produce t...
+2026-12-12,heldout-samples,02-security-introduction,1,ai,100%,0%,0%,0%,highly confident,357,web,"Firmware updates are how embedded and IoT devices receive security patches, feat..."
+2026-12-12,heldout-samples,02-security-introduction,2,ai,100%,0%,0%,0%,highly confident,357,web,"Firmware updates are how embedded and IoT devices receive security patches, feat..."
+2026-12-12,heldout-samples,03-public-health-discussion,1,ai,100%,0%,0%,0%,highly confident,319,web,"In this non-randomised evaluation of 48 secondary schools, school-located clinic..."
+2026-12-12,heldout-samples,03-public-health-discussion,2,ai,100%,0%,0%,0%,highly confident,319,web,"In this non-randomised evaluation of 48 secondary schools, school-located clinic..."
+2026-12-12,heldout-samples,04-education-review,1,ai,100%,0%,0%,0%,highly confident,260,web,Peer tutoring has accumulated a substantial evidence base across secondary and t...
+2026-12-12,heldout-samples,04-education-review,2,ai,100%,0%,0%,0%,highly confident,260,web,Peer tutoring has accumulated a substantial evidence base across secondary and t...
+2026-12-12,heldout-samples,05-history-introduction,1,ai,100%,0%,0%,0%,highly confident,322,web,"At dawn on 11 March 1862, about two hundred lightermen rowed into the mouth of t..."
+2026-12-12,heldout-samples,05-history-introduction,2,ai,100%,0%,0%,0%,highly confident,322,web,"At dawn on 11 March 1862, about two hundred lightermen rowed into the mouth of t..."
+2026-12-12,heldout-samples,06-nih-specific-aims,1,ai,100%,0%,0%,0%,highly confident,415,web,"Insomnia disorder affects roughly 10% of adults and drives daytime impairment, c..."
+2026-12-12,heldout-samples,06-nih-specific-aims,2,ai,100%,0%,0%,0%,highly confident,415,web,"Insomnia disorder affects roughly 10% of adults and drives daytime impairment, c..."
+2026-12-12,heldout-samples,07-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,328,web,"Soils hold more carbon than the atmosphere and vegetation combined, and whether ..."
+2026-12-12,heldout-samples,07-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,328,web,"Soils hold more carbon than the atmosphere and vegetation combined, and whether ..."
+2026-12-12,heldout-samples,08-reviewer-response,1,ai,100%,0%,0%,0%,highly confident,365,web,"Paper: ""ReachGrasp: Tactile-Guided Grasp Refinement for Cluttered Bin Picking"" (..."
+2026-12-12,heldout-samples,08-reviewer-response,2,ai,100%,0%,0%,0%,highly confident,365,web,"Paper: ""ReachGrasp: Tactile-Guided Grasp Refinement for Cluttered Bin Picking"" (..."
+2026-12-12,heldout-samples,09-materials-results,1,ai,100%,0%,0%,0%,highly confident,334,web,Structure and dopant distribution.
+2026-12-12,heldout-samples,09-materials-results,2,ai,100%,0%,0%,0%,highly confident,334,web,Structure and dopant distribution.
+2026-12-12,heldout-samples,10-cover-letter,1,ai,100%,0%,0%,0%,highly confident,295,web,"Dear Dr. Okonkwo-Reyes,"
+2026-12-12,heldout-samples,10-cover-letter,2,ai,100%,0%,0%,0%,highly confident,295,web,"Dear Dr. Okonkwo-Reyes,"
+2026-12-12,heldout-rebuild,01-ml-abstract,1,ai,100%,0%,0%,0%,highly confident,249,web,"A medical image classifier is often deployed at a hospital that did not produce ... [hl D1,M1,L8,H3]"
+2026-12-12,heldout-rebuild,01-ml-abstract,2,ai,100%,0%,0%,0%,highly confident,249,web,"A medical image classifier is often deployed at a hospital that did not produce ... [hl D1,M1,L8,H3]"
+2026-12-12,heldout-rebuild,02-security-introduction,1,ai,100%,0%,0%,0%,highly confident,369,web,"Embedded and IoT devices get security patches, feature changes and bug fixes thr... [hl D1,M13,L3]"
+2026-12-12,heldout-rebuild,02-security-introduction,2,ai,100%,0%,0%,0%,highly confident,369,web,"Embedded and IoT devices get security patches, feature changes and bug fixes thr... [hl D1,M13,L3]"
+2026-12-12,heldout-rebuild,03-public-health-discussion,1,ai,100%,0%,0%,0%,highly confident,324,web,"Among Year 8 students in this non-randomised evaluation of 48 secondary schools,... [hl D4,L10,H2]"
+2026-12-12,heldout-rebuild,03-public-health-discussion,2,ai,100%,0%,0%,0%,highly confident,324,web,"Among Year 8 students in this non-randomised evaluation of 48 secondary schools,... [hl D4,L10,H2]"
+2026-12-12,heldout-rebuild,04-education-review,1,ai,100%,0%,0%,0%,highly confident,249,web,"Research on peer tutoring spans secondary and tertiary education. [hl D2,L10,H2]"
+2026-12-12,heldout-rebuild,04-education-review,2,ai,100%,0%,0%,0%,highly confident,249,web,"Research on peer tutoring spans secondary and tertiary education. [hl D2,L10,H2]"
+2026-12-12,heldout-rebuild-specifics,01-ml-abstract,1,ai,100%,0%,0%,0%,highly confident,256,web,"A dermoscopy classifier we moved to a partner clinic in Tampere kept its AUROC (... [hl D1,M1,L9,H1]"
+2026-12-12,heldout-rebuild-specifics,01-ml-abstract,2,ai,100%,0%,0%,0%,highly confident,256,web,"A dermoscopy classifier we moved to a partner clinic in Tampere kept its AUROC (... [hl D1,M1,L9,H1]"
+2026-12-12,heldout-rebuild-specifics,02-security-introduction,1,ai,100%,0%,0%,0%,highly confident,470,web,"Because firmware on embedded and IoT devices sits beneath the operating system a... [hl D3,M3,L13,G1,H1]"
+2026-12-12,heldout-rebuild-specifics,02-security-introduction,2,ai,100%,0%,0%,0%,highly confident,470,web,"Because firmware on embedded and IoT devices sits beneath the operating system a... [hl D3,M3,L13,G1,H1]"
+2026-12-12,heldout-rebuild-specifics,03-public-health-discussion,1,ai,100%,0%,0%,0%,highly confident,466,web,"In this non-randomised evaluation, first-dose HPV coverage among 9,640 Year 8 st... [hl D4,M11,L3,G2]"
+2026-12-12,heldout-rebuild-specifics,03-public-health-discussion,2,ai,100%,0%,0%,0%,highly confident,466,web,"In this non-randomised evaluation, first-dose HPV coverage among 9,640 Year 8 st... [hl D4,M11,L3,G2]"
+2026-12-12,ours-polish,01-abstract-se,3,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language... [task 5.1 rescan; hl D1,M1,L4,H2]"
+2026-12-12,ours-polish,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,331,web,"This growth has a cost for security. [task 5.1 rescan; hl D1,L10,H4]"
+2026-12-12,ours-polish,03-related-work-fuzzing,3,ai,100%,0%,0%,0%,highly confident,271,web,"LLM-based fuzzing. [task 5.1 rescan; hl D2,L9,H3]"
+2026-12-12,ours-polish,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,261,web,"Participants completed tasks 26% faster with the assistant, and most reported th... [task 5.1 rescan; hl D1,M2,L6,H4]"
+2026-12-12,ours-polish,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,229,web,"Significance. [task 5.1 rescan; hl D1,M2,L4,H6]"
+2026-12-12,ours-polish,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,217,web,"My interest in software security began during my undergraduate studies, when I f... [task 5.1 rescan; hl D3,M1,L3,H3]"
+2026-12-12,ours-polish,07-abstract-biomed,3,ai,100%,0%,0%,0%,highly confident,236,web,"The burden of AMR in community settings remains poorly characterized, particular... [task 5.1 rescan; hl D1,L10,H2]"
+2026-12-12,ours-rebuild,01-abstract-se,3,ai,100%,0%,0%,0%,highly confident,124,web,"AI coding assistants such as GitHub Copilot and ChatGPT make development faster,... [task 5.1 rescan; hl D1,M2,L1,H3]"
+2026-12-12,ours-rebuild,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,295,web,"WebAssembly (Wasm) was designed to run compute-heavy code in browsers at close t... [task 5.1 rescan; hl D1,M3,L5,H5]"
+2026-12-12,ours-rebuild,03-related-work-fuzzing,3,ai,100%,0%,0%,0%,highly confident,253,web,"ChatAFL [15] used an LLM for protocol fuzzing, and its mutations follow what the... [task 5.1 rescan; hl D1,M3,L5,H7]"
+2026-12-12,ours-rebuild,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,195,web,"But participants with the assistant found the flaw we planted in Task 3 less oft... [task 5.1 rescan; hl D1,M3,L4,H3]"
+2026-12-12,ours-rebuild,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,191,web,"In the high-profile SolarWinds, Log4Shell, and xz Utils backdoor incidents, comp... [task 5.1 rescan; hl D1,M1,L3,H6]"
+2026-12-12,ours-rebuild,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,198,web,"I want this fellowship to make me an independent researcher with my own line of ... [task 5.1 rescan; hl D1,M1,L2,H6]"
+2026-12-12,ours-rebuild,07-abstract-biomed,3,ai,100%,0%,0%,100%,highly confident,168,web,"Methods: In a multicentre cross-sectional study at 14 primary care clinics from ... [task 5.1 rescan; hl D1,L3,H5]"
+2026-12-12,ours-rebuild-specifics,01-abstract-se,3,ai,100%,0%,0%,100%,highly confident,236,web,"GitHub Copilot, ChatGPT, and other AI coding assistants make development faster,... [task 5.1 rescan; hl D3,L6,H2]"
+2026-12-12,ours-rebuild-specifics,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,406,web,"WebAssembly (Wasm) was designed to run compute-heavy code inside browsers at clo... [task 5.1 rescan; hl D2,L12,H5]"
+2026-12-12,ours-rebuild-specifics,03-related-work-fuzzing,3,ai,100%,0%,0%,0%,highly confident,340,web,"LLM-based Fuzzing. [task 5.1 rescan; hl D1,M1,L11,H4]"
+2026-12-12,ours-rebuild-specifics,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,312,web,"With 24 participants per condition, those using GitHub Copilot (May 2025 release... [task 5.1 rescan; hl D2,L3,H9]"
+2026-12-12,ours-rebuild-specifics,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,315,web,"Significance. [task 5.1 rescan; hl D1,M2,L10,H3]"
+2026-12-12,ours-rebuild-specifics,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,325,web,"In my third undergraduate year, a buffer over-read in the PDF parser of a studen... [task 5.1 rescan; hl D4,L5,H6]"
+2026-12-12,ours-rebuild-specifics,07-abstract-biomed,3,ai,100%,0%,0%,97%,highly confident,248,web,"Methods: A multicentre cross-sectional study was conducted from January 2022 to ... [task 5.1 rescan; hl D1,M2,L5,H4]"
+2026-12-12,claude-web-rebuild,01-abstract-se,3,ai,100%,0%,0%,0%,highly confident,150,web,"AI coding assistants such as GitHub Copilot and ChatGPT, built on Large Language... [task 5.1 rescan; hl D2,M3,L1,G1]"
+2026-12-12,claude-web-rebuild,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,327,web,"WebAssembly (Wasm) began as a way to get near-native speed for computationally i... [task 5.1 rescan; hl D2,M6,L10,G1]"
+2026-12-12,claude-web-rebuild,03-related-work-fuzzing,3,ai,100%,0%,0%,0%,highly confident,270,web,"TitanFuzz [12] pioneered LLM-based fuzzing of deep learning libraries by using C... [task 5.1 rescan; hl D1,L9,H6]"
+2026-12-12,claude-web-rebuild,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,255,web,"With the assistant, participants completed tasks 26% faster, and most reported t... [task 5.1 rescan; hl D4,M1,L5,H3]"
+2026-12-12,claude-web-rebuild,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,233,web,"SolarWinds, Log4Shell, and the backdoor in xz Utils show why software supply cha... [task 5.1 rescan; hl D1,L12,H1]"
+2026-12-12,claude-web-rebuild,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,295,web,"I became interested in software security as an undergraduate, when I saw how one... [task 5.1 rescan; hl D3,L8,H4]"
+2026-12-12,claude-web-rebuild,07-abstract-biomed,3,ai,100%,0%,0%,0%,highly confident,204,web,"Background: Antimicrobial resistance (AMR) makes standard treatments for common ... [task 5.1 rescan; hl D1,M1,L9,H2]"
+2026-12-12,claude-web-rebuild-specifics,01-abstract-se,3,ai,100%,0%,0%,99%,highly confident,219,web,"In an empirical study of 1,247 open-source repositories, we analyzed over 3.2 mi... [task 5.1 rescan; hl D1,L8,H1]"
+2026-12-12,claude-web-rebuild-specifics,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,382,web,"In 2024 we found a cryptominer inside a WebAssembly (Wasm) module shipped with a... [task 5.1 rescan; hl D2,M1,L15,G1]"
+2026-12-12,claude-web-rebuild-specifics,03-related-work-fuzzing,3,ai,100%,0%,0%,0%,highly confident,313,web,"LLM-based Fuzzing. [task 5.1 rescan; hl D4,L7,H6]"
+2026-12-12,claude-web-rebuild-specifics,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,299,web,"Assistant users finished the four tasks in a median of 31 minutes, against 42 fo... [task 5.1 rescan; hl D4,M1,L7,H4]"
+2026-12-12,claude-web-rebuild-specifics,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,296,web,"Significance. [task 5.1 rescan; hl D2,L8,H5]"
+2026-12-12,claude-web-rebuild-specifics,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,264,web,"During my PhD I worked on detecting vulnerabilities in WebAssembly binaries. [task 5.1 rescan; hl D1,M4,L2,H7]"
+2026-12-12,claude-web-rebuild-specifics,07-abstract-biomed,3,ai,100%,0%,0%,99%,highly confident,231,web,"We aimed to estimate the prevalence and determinants of antibiotic-resistant uri... [task 5.1 rescan; hl D1,M3,L6,H4]"
+2026-12-12,claude-web-blind-writer-alt,01-abstract-se,3,ai,100%,0%,0%,96%,highly confident,237,web,"Yet their long-run effect on code quality is little studied. [task 5.1 rescan; hl D1,L5,H6]"
+2026-12-12,claude-web-blind-writer-alt,02-introduction-security,3,ai,100%,0%,0%,0%,highly confident,416,web,"WebAssembly (Wasm) originally targeted compute-heavy code running at close to na... [task 5.1 rescan; hl D1,M1,L7,H14]"
+2026-12-12,claude-web-blind-writer-alt,03-related-work-fuzzing,3,ai,100%,0%,0%,95%,highly confident,339,web,"LLM-based Fuzzing. [task 5.1 rescan; hl D1,M1,L10,H7]"
+2026-12-12,claude-web-blind-writer-alt,04-discussion-hci,3,ai,100%,0%,0%,0%,highly confident,300,web,"Across 24 participants per condition, the median time for the four tasks was 31 ... [task 5.1 rescan; hl D1,M3,L11,H3]"
+2026-12-12,claude-web-blind-writer-alt,05-grant-significance,3,ai,100%,0%,0%,0%,highly confident,317,web,"Significance. [task 5.1 rescan; hl D1,M1,L13,H3]"
+2026-12-12,claude-web-blind-writer-alt,06-fellowship-statement,3,ai,100%,0%,0%,0%,highly confident,336,web,"My interest in software security began in my third undergraduate year, when a bu... [task 5.1 rescan; hl D3,M1,L10,H8]"
+2026-12-12,claude-web-blind-writer-alt,07-abstract-biomed,3,ai,100%,0%,0%,100%,highly confident,248,web,"A multicentre cross-sectional study was conducted in 14 primary care clinics in ... [task 5.1 rescan; hl D1,M1,L11,H4]"
+2026-12-12,heldout-rebuild,05-history-introduction,1,ai,100%,0%,0%,0%,highly confident,328,web,"For six days the steamer Aurélie, which had arrived from Alexandria with 1,840 b... [hl D2,L10,H3]"
+2026-12-12,heldout-rebuild,05-history-introduction,2,ai,100%,0%,0%,0%,highly confident,328,web,"For six days the steamer Aurélie, which had arrived from Alexandria with 1,840 b... [hl D2,L10,H3]"
+2026-12-12,heldout-rebuild,06-nih-specific-aims,1,ai,100%,0%,0%,0%,highly confident,431,web,"Roughly 10% of adults have insomnia disorder, which drives daytime impairment, c... [hl D3,M1,L21,H3]"
+2026-12-12,heldout-rebuild,06-nih-specific-aims,2,ai,100%,0%,0%,0%,highly confident,431,web,"Roughly 10% of adults have insomnia disorder, which drives daytime impairment, c... [hl D3,M1,L21,H3]"
+2026-12-12,heldout-rebuild,07-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,337,web,"Soil carbon exceeds the combined carbon of the atmosphere and vegetation. [hl D1,L14,H4]"
+2026-12-12,heldout-rebuild,07-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,337,web,"Soil carbon exceeds the combined carbon of the atmosphere and vegetation. [hl D1,L14,H4]"
+2026-12-12,heldout-rebuild-specifics,04-education-review,1,ai,100%,0%,0%,0%,highly confident,392,web,"In early syntheses, tutees who worked with trained classmates on structured task... [hl D3,L15,G1,H2]"
+2026-12-12,heldout-rebuild-specifics,04-education-review,2,ai,100%,0%,0%,0%,highly confident,392,web,"In early syntheses, tutees who worked with trained classmates on structured task... [hl D3,L15,G1,H2]"
+2026-12-12,heldout-rebuild-specifics,05-history-introduction,1,ai,100%,0%,0%,0%,highly confident,461,web,"On 11 March 1862 the lightermen of Marseille blockaded the Joliette basin. [hl D2,M4,L13,G1,H2]"
+2026-12-12,heldout-rebuild-specifics,05-history-introduction,2,ai,100%,0%,0%,0%,highly confident,461,web,"On 11 March 1862 the lightermen of Marseille blockaded the Joliette basin. [hl D2,M3,L14,G1,H2]"
+2026-12-12,heldout-rebuild-specifics,06-nih-specific-aims,1,ai,100%,0%,0%,0%,highly confident,579,web,"Roughly 10% of adults have insomnia disorder, and it leads to daytime impairment... [hl D3,M2,L21,G1,H5]"
+2026-12-12,heldout-rebuild-specifics,06-nih-specific-aims,2,ai,100%,0%,0%,0%,highly confident,579,web,"Roughly 10% of adults have insomnia disorder, and it leads to daytime impairment... [hl D3,M2,L21,G1,H5]"
+2026-12-12,heldout-rebuild-specifics,07-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,486,web,"Soils hold more carbon than the atmosphere and vegetation combined. [hl D2,M7,L10,H5]"
+2026-12-12,heldout-rebuild-specifics,07-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,486,web,"Soils hold more carbon than the atmosphere and vegetation combined. [hl D2,M7,L10,H5]"
+2026-12-12,heldout-rebuild,08-reviewer-response,1,ai,100%,0%,0%,0%,highly confident,351,web,"The 92.3% success rate in Table 2 is based on 300 trials, but the baselines were... [hl D2,L20,H3]"
+2026-12-12,heldout-rebuild,08-reviewer-response,2,ai,100%,0%,0%,0%,highly confident,351,web,"The 92.3% success rate in Table 2 is based on 300 trials, but the baselines were... [hl D2,L20,H3]"
+2026-12-12,heldout-rebuild-specifics,08-reviewer-response,1,ai,100%,0%,0%,0%,highly confident,450,web,"The 92.3% success rate in Table 2 is based on 300 trials, but the baselines were... [hl D2,M1,L25,G1]"
+2026-12-12,heldout-rebuild-specifics,08-reviewer-response,2,ai,100%,0%,0%,0%,highly confident,450,web,"The 92.3% success rate in Table 2 is based on 300 trials, but the baselines were... [hl D2,M1,L25,G1]"
+2026-12-12,heldout-rebuild,09-materials-results,1,ai,100%,0%,0%,0%,highly confident,341,web,"Structure and dopant distribution. [hl D4,M1,L18,G1,H2]"
+2026-12-12,heldout-rebuild,09-materials-results,2,ai,100%,0%,0%,0%,highly confident,341,web,"Structure and dopant distribution. [hl D4,M1,L18,G1,H2]"
+2026-12-12,heldout-rebuild,10-cover-letter,1,ai,100%,0%,0%,0%,highly confident,284,web,"Dear Dr. Okonkwo-Reyes, [hl D2,L19,H1]"
+2026-12-12,heldout-rebuild,10-cover-letter,2,ai,100%,0%,0%,0%,highly confident,284,web,"Dear Dr. Okonkwo-Reyes, [hl D2,L19,H1]"
+2026-12-12,heldout-rebuild-specifics,09-materials-results,1,ai,100%,0%,0%,0%,highly confident,516,web,"Structure and dopant distribution. [hl D1,M2,L22,H9]"
+2026-12-12,heldout-rebuild-specifics,09-materials-results,2,ai,100%,0%,0%,0%,highly confident,516,web,"Structure and dopant distribution. [hl D1,M2,L22,H9]"
+2026-12-12,heldout-rebuild-specifics,10-cover-letter,1,ai,100%,0%,0%,0%,highly confident,385,web,"Dear Dr. Okonkwo-Reyes, [hl D1,L25,H2]"
+2026-12-12,heldout-rebuild-specifics,10-cover-letter,2,ai,100%,0%,0%,0%,highly confident,385,web,"Dear Dr. Okonkwo-Reyes, [hl D1,L25,H2]"
+2026-12-12,ab-old,1-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,324,web,"WebAssembly (Wasm) was originally designed to run computation-heavy code in the ... [hl D3,L12,H3]"
+2026-12-12,ab-old,1-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,324,web,"WebAssembly (Wasm) was originally designed to run computation-heavy code in the ... [hl D3,L12,H3]"
+2026-12-12,ab-old,1-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,267,web,"When using the assistant, participants completed tasks 26% faster, and most repo... [hl D2,L10,H2]"
+2026-12-12,ab-old,1-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,267,web,"When using the assistant, participants completed tasks 26% faster, and most repo... [hl D2,L10,H2]"
+2026-12-12,ab-old,1-06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,222,web,"I became interested in software security as an undergraduate, when I discovered ... [hl D3,L4,H4]"
+2026-12-12,ab-old,1-06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,222,web,"I became interested in software security as an undergraduate, when I discovered ... [hl D3,M1,L1,H6]"
+2026-12-12,ab-old,2-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,313,web,"It has since spread to video editors, games, serverless functions, and blockchai... [hl D1,L14,H2]"
+2026-12-12,ab-old,2-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,313,web,"It has since spread to video editors, games, serverless functions, and blockchai... [hl D1,L14,H2]"
+2026-12-12,ab-old,2-03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,262,web,"Fuzz4All [14] makes LLM-based fuzzing universal, and its effectiveness was shown... [hl D1,M1,L7,H7]"
+2026-12-12,ab-old,2-03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,262,web,"Fuzz4All [14] makes LLM-based fuzzing universal, and its effectiveness was shown... [hl D1,M1,L7,H7]"
+2026-12-12,ab-old,2-04-discussion-hci,1,ai,100%,0%,0%,97%,highly confident,253,web,"With the assistant, participants completed tasks 26% faster, and most reported a... [hl D4,M2,L2,G1,H4]"
+2026-12-12,ab-old,2-04-discussion-hci,2,ai,100%,0%,0%,97%,highly confident,253,web,"This suggests that an assistant's value depends both on the quality of its sugge... [hl D4,M1,L2,H6]"
+2026-12-12,ab-old,3-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,306,web,"WebAssembly (Wasm) was designed so that browsers could run computationally inten... [hl D3,L9,H5]"
+2026-12-12,ab-old,3-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,306,web,"WebAssembly (Wasm) was designed so that browsers could run computationally inten... [hl D3,L9,H5]"
+2026-12-12,ab-old,3-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,247,web,"With the assistant, participants finished tasks 26% faster, and most reported a ... [hl D1,L9,H3]"
+2026-12-12,ab-old,3-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,247,web,"With the assistant, participants finished tasks 26% faster, and most reported a ... [hl D1,M1,L8,H3]"
+2026-12-12,ab-old,3-06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,232,web,"My interest in software security began as an undergraduate, when I learned that ... [hl D2,M2,L3,H4]"
+2026-12-12,ab-old,3-06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,232,web,"My interest in software security began as an undergraduate, when I learned that ... [hl D2,M2,L3,H4]"
+2026-12-12,ab-old,4-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,301,web,"WebAssembly (Wasm) was originally designed so that browsers could run compute-in... [hl D2,M1,L5,H9]"
+2026-12-12,ab-old,4-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,301,web,"WebAssembly (Wasm) was originally designed so that browsers could run compute-in... [hl D2,M1,L5,H9]"
+2026-12-12,ab-old,4-03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,271,web,"Such programs are more likely to trigger edge-case bugs. [hl D1,M1,L9,H6]"
+2026-12-12,ab-old,4-03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,271,web,"Fuzz4All [14] extended LLM-based fuzzing to a universal setting and showed it to... [hl D2,L8,H7]"
+2026-12-12,ab-old,4-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,246,web,"Several participants also admitted afterward that they had accepted suggestions ... [hl D2,M1,L8,H3]"
+2026-12-12,ab-old,4-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,246,web,"Several participants also admitted afterward that they had accepted suggestions ... [hl D2,M1,L8,H3]"
+2026-12-12,ab-new,1-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,285,web,"Wasm modules ship as compact binaries, which makes them hard to inspect, and tra... [hl D1,L9,H5]"
+2026-12-12,ab-new,1-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,285,web,"Wasm modules ship as compact binaries, which makes them hard to inspect, and tra... [hl D1,L9,H5]"
+2026-12-12,ab-new,1-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,244,web,"Several of them also accepted suggestions that they later admitted they did not ... [hl D2,L9,H3]"
+2026-12-12,ab-new,1-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,244,web,"Several of them also accepted suggestions that they later admitted they did not ... [hl D2,L9,H3]"
+2026-12-12,ab-new,1-06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,208,web,"I came to software security as an undergraduate, when I first found out how a si... [hl D1,M1,L7,H3]"
+2026-12-12,ab-new,1-06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,208,web,"I came to software security as an undergraduate, when I first found out how a si... [hl D1,M1,L7,H3]"
+2026-12-12,ab-new,2-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,274,web,"WebAssembly (Wasm) was designed so that browsers could run computationally inten... [hl D2,L4,H7]"
+2026-12-12,ab-new,2-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,274,web,"WebAssembly (Wasm) was designed so that browsers could run computationally inten... [hl D2,L4,H7]"
+2026-12-12,ab-new,2-03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,252,web,"Fuzz4All [14] extended the approach to a universal setting and was effective acr... [hl D2,M1,L8,H3]"
+2026-12-12,ab-new,2-03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,252,web,"FuzzGPT [13] built on TitanFuzz [12] by prompting LLMs for unusual programs, whi... [hl D2,M2,L8,H2]"
+2026-12-12,ab-new,2-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,241,web,"With the assistant, participants finished tasks 26% faster, and most said it mad... [hl D1,L9,H2]"
+2026-12-12,ab-new,2-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,241,web,"With the assistant, participants finished tasks 26% faster, and most said it mad... [hl D1,L9,H2]"
+2026-12-12,ab-new,3-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,283,web,"WebAssembly (Wasm) was first designed so that browsers could run computationally... [hl D1,M1,L11,H2]"
+2026-12-12,ab-new,3-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,283,web,"WebAssembly (Wasm) was first designed so that browsers could run computationally... [hl D1,M1,L11,H2]"
+2026-12-12,ab-new,3-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,221,web,"With the assistant, participants finished tasks 26% faster, and most said it mad... [hl D1,M1,L7,H3]"
+2026-12-12,ab-new,3-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,221,web,"With the assistant, participants finished tasks 26% faster, and most said it mad... [hl D1,M1,L7,H3]"
+2026-12-12,ab-new,3-06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,155,web,"I became interested in software security as an undergraduate, when I learned tha... [hl D1,M1,L2,H3]"
+2026-12-12,ab-new,3-06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,155,web,"I became interested in software security as an undergraduate, when I learned tha... [hl D1,M1,L2,H3]"
+2026-12-12,ab-new,4-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,275,web,"Standalone runtimes such as Wasmtime and WasmEdge run it outside the browser, an... [hl D1,L10,H3]"
+2026-12-12,ab-new,4-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,275,web,"Standalone runtimes such as Wasmtime and WasmEdge run it outside the browser, an... [hl D1,L10,H3]"
+2026-12-12,ab-new,4-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,248,web,"With the assistant, participants completed tasks 26% faster, and most said it ma... [hl D1,M2,L8,H4]"
+2026-12-12,ab-new,4-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,248,web,"With the assistant, participants completed tasks 26% faster, and most said it ma... [hl D1,M2,L8,H4]"
+2026-12-12,ab-paste-old,0-02-introduction-security,1,ai,100%,0%,0%,0%,highly confident,270,web,"Wasm modules ship as compact binaries, which makes them hard to inspect, and att... [hl D2,L8,H5]"
+2026-12-12,ab-paste-old,0-02-introduction-security,2,ai,100%,0%,0%,0%,highly confident,270,web,"Wasm modules ship as compact binaries, which makes them hard to inspect, and att... [hl D2,L8,H5]"
+2026-12-12,ab-paste-old,0-03-related-work-fuzzing,1,ai,56%,44%,0%,0%,uncertain,259,web,"Fuzz4All [14] took LLM-based fuzzing to a universal setting and showed that it i... [hl D6,M4,G2,H4]"
+2026-12-12,ab-paste-old,0-03-related-work-fuzzing,2,ai,57%,43%,0%,0%,uncertain,259,web,"Fuzz4All [14] took LLM-based fuzzing to a universal setting and showed that it i... [hl D2,M4,L4,G1,H5]"
+2026-12-12,ab-paste-old,0-04-discussion-hci,1,ai,100%,0%,0%,0%,highly confident,224,web,"Participants completed tasks 26% faster with the assistant, and most reported th... [hl D2,L7,H3]"
+2026-12-12,ab-paste-old,0-04-discussion-hci,2,ai,100%,0%,0%,0%,highly confident,224,web,"Participants completed tasks 26% faster with the assistant, and most reported th... [hl D2,L7,H3]"
+2026-12-12,ab-paste-old,0-06-fellowship-statement,1,ai,100%,0%,0%,0%,highly confident,193,web,"I became interested in software security as an undergraduate, when I first learn... [hl D2,M1,L3,H4]"
+2026-12-12,ab-paste-old,0-06-fellowship-statement,2,ai,100%,0%,0%,0%,highly confident,193,web,"I became interested in software security as an undergraduate, when I first learn... [hl D2,M1,L3,H4]"
+2026-12-12,ab-new,4-03-related-work-fuzzing,1,ai,100%,0%,0%,0%,highly confident,265,web,"LLM-based fuzzing. [hl D1,M1,L10,H4]"
+2026-12-12,ab-new,4-03-related-work-fuzzing,2,ai,100%,0%,0%,0%,highly confident,265,web,"LLM-based fuzzing. [hl D1,M1,L10,H4]"
+2026-12-12,own-draft,h01-cs-CR,1,human,0%,0%,100%,,highly confident,199,web,The MAVLink is lightweight communication protocol between Unmanned Aerial Vehicl... [green only]
+2026-12-12,own-draft,h02-cs-CR,1,human,0%,0%,100%,,highly confident,234,web,"Most research in the area of intrusion detection require datasets to develop, ev... [green only]"
+2026-12-12,own-draft,h03-cs-CR,1,human,0%,0%,100%,,highly confident,210,web,There was time when the word security was only confined to the physical protect... [green only]
+2026-12-12,own-draft,h04-cs-CR,1,human,0%,0%,100%,,highly confident,234,web,Spectre attacks and their many subsequent variants are a new vulnerability class... [green only]
+2026-12-12,own-draft,h05-cs-LG,1,human,0%,0%,100%,,highly confident,194,web,"Virtual Human Simulation have been widely used for different purposes, such as c... [green only]"
+2026-12-12,own-draft,h06-cs-LG,1,human,0%,0%,100%,,highly confident,197,web,"In this work, we define a collaborative and privacy-preserving machine teaching ... [green only]"
+2026-12-12,own-draft,h07-cs-LG,1,human,0%,0%,100%,,highly confident,212,web,Federated learning performs distributed model training using local data hosted b... [green only]
+2026-12-12,own-draft,h08-cs-LG,1,human,0%,0%,100%,,highly confident,243,web,The emergence of real-time auction in online advertising has drawn huge attentio... [green only]
+2026-12-12,own-draft,h09-cs-SE,1,human,0%,0%,100%,,highly confident,212,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,own-draft,h10-cs-SE,1,human,0%,0%,100%,,highly confident,199,web,"Organizations highly depend of enterprise systems (ES), which are unlikely to de... [green only]"
+2026-12-12,own-draft,h11-cs-SE,1,human,0%,0%,100%,,highly confident,189,web,Technological advances regarding software integration processes have revolutioni... [green only]
+2026-12-12,own-draft,h12-cs-SE,1,human,0%,0%,100%,,highly confident,179,web,Intelligent services provide the power of AI to developers via simple RESTful AP... [green only]
+2026-12-12,own-draft,h13-q-bio-PE,1,human,0%,0%,100%,,highly confident,196,web,In the marine environment biological processes are strongly affected by oceanic ... [green only]
+2026-12-12,own-draft,h14-q-bio-PE,1,human,0%,0%,100%,,highly confident,258,web,"The ""New York State on Pause"" executive order came into effect on March 22 with ... [green only]"
+2026-12-12,own-draft,h15-q-bio-PE,1,human,0%,0%,100%,,highly confident,247,web,"We study the influence of the rate of the attainment of herd immunity (HI), in t... [green only]"
+2026-12-12,own-draft,h16-q-bio-PE,1,human,0%,0%,100%,,highly confident,244,web,The current outbreak of the coronavirus disease 2019 (COVID-19) is an unpreceden... [green only]
+2026-12-12,own-gemini-proofread,h01-cs-CR,1,human,0%,0%,100%,,highly confident,197,web,MAVLink is a lightweight communication protocol between Unmanned Aerial Vehicles... [green only] [model: Carbon (4 Carbon)]
+2026-12-12,own-gemini-proofread,h02-cs-CR,1,human,0%,0%,100%,,highly confident,232,web,"Most research in the area of intrusion detection requires datasets to develop, e... [green only]"
+2026-12-12,own-gemini-proofread,h03-cs-CR,1,human,0%,0%,100%,,highly confident,212,web,There was a time when the word security was only confined to the physical protec... [green only]
+2026-12-12,own-gemini-proofread,h04-cs-CR,1,human,0%,0%,100%,,highly confident,235,web,Spectre attacks and their many subsequent variants are a new vulnerability class... [green only]
+2026-12-12,own-gemini-proofread,h05-cs-LG,1,human,0%,0%,100%,,highly confident,190,web,"Virtual Human Simulation has been widely used for different purposes, such as co... [green only]"
+2026-12-12,own-gemini-proofread,h06-cs-LG,1,human,0%,0%,100%,,highly confident,198,web,"In this work, we define a collaborative and privacy-preserving machine teaching ... [green only]"
+2026-12-12,own-gemini-proofread,h07-cs-LG,1,human,0%,0%,100%,,highly confident,210,web,Federated learning performs distributed model training using local data hosted b... [green only]
+2026-12-12,own-gemini-proofread,h08-cs-LG,1,human,0%,0%,100%,,highly confident,249,web,The emergence of real-time auctions in online advertising has drawn huge attenti... [green only]
+2026-12-12,own-gemini-proofread,h09-cs-SE,1,human,0%,0%,100%,,highly confident,214,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,own-gemini-proofread,h10-cs-SE,1,human,0%,0%,100%,,highly confident,204,web,"Organizations heavily depend on enterprise systems (ES), which are unlikely to d... [green only]"
+2026-12-12,own-gemini-proofread,h11-cs-SE,1,human,0%,0%,100%,,highly confident,187,web,Technological advances regarding software integration processes have revolutioni... [green only]
+2026-12-12,own-gemini-proofread,h12-cs-SE,1,human,0%,0%,100%,,highly confident,178,web,Intelligent services provide the power of AI to developers via simple RESTful AP... [green only]
+2026-12-12,own-gemini-proofread,h13-q-bio-PE,1,human,0%,0%,100%,,highly confident,196,web,In the marine environment biological processes are strongly affected by oceanic ... [green only]
+2026-12-12,own-gemini-proofread,h14-q-bio-PE,1,human,0%,0%,100%,,highly confident,260,web,"The ""New York State on Pause"" executive order came into effect on March 22 with ... [green only]"
+2026-12-12,own-gemini-proofread,h15-q-bio-PE,1,human,0%,0%,100%,,highly confident,248,web,"We study the influence of the rate of the attainment of herd immunity (HI), in t... [green only]"
+2026-12-12,own-gemini-proofread,h16-q-bio-PE,1,human,0%,0%,100%,,highly confident,245,web,The current outbreak of coronavirus disease 2019 (COVID-19) is an unprecedented ... [green only]
+2026-12-12,own-gemini-polish,h01-cs-CR,1,mixed,0%,100%,0%,0%,highly confident,156,web,It defines a set of bidirectional messages that carry UAV state telemetry and co... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished] [model: Carbon (4 Carbon)]
+2026-12-12,own-gemini-polish,h01-cs-CR,2,mixed,0%,100%,0%,0%,highly confident,156,web,It defines a set of bidirectional messages that carry UAV state telemetry and co... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h02-cs-CR,1,mixed,0%,100%,0%,0%,highly confident,219,web,These synthetic attacks blend into the background traffic by mimicking its prope... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h02-cs-CR,2,mixed,0%,100%,0%,0%,highly confident,219,web,These synthetic attacks blend into the background traffic by mimicking its prope... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h03-cs-CR,1,mixed,0%,100%,0%,0%,highly confident,137,web,"There was a time when the word ""security"" was confined to the physical protectio... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h03-cs-CR,2,mixed,0%,100%,0%,0%,highly confident,137,web,"There was a time when the word ""security"" was confined to the physical protectio... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h04-cs-CR,1,mixed,0%,100%,0%,0%,highly confident,201,web,Spectre attacks and their numerous variants constitute a major class of vulnerab... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h04-cs-CR,2,mixed,0%,100%,0%,0%,highly confident,201,web,Spectre attacks and their numerous variants constitute a major class of vulnerab... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h05-cs-LG,1,human,0%,0%,100%,,highly confident,171,web,"Virtual human simulations have been widely used for different purposes, such as ... [green only]"
+2026-12-12,own-gemini-polish,h06-cs-LG,1,mixed,0%,100%,0%,0%,highly confident,177,web,"In this work, we propose a collaborative, privacy-preserving machine teaching pa... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h06-cs-LG,2,mixed,0%,100%,0%,,highly confident,177,web,"In this work, we propose a collaborative, privacy-preserving machine teaching pa... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h07-cs-LG,1,mixed,0%,100%,0%,0%,highly confident,198,web,Federated learning performs distributed model training using local data hosted b... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h07-cs-LG,2,mixed,0%,100%,0%,,highly confident,198,web,Federated learning performs distributed model training using local data hosted b... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h08-cs-LG,1,mixed,0%,100%,0%,0%,highly confident,215,web,To address the right-censoring issue inherent in second-price auction mechanisms... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h08-cs-LG,2,mixed,0%,100%,0%,,highly confident,215,web,To address the right-censoring issue inherent in second-price auction mechanisms... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h09-cs-SE,1,human,0%,0%,100%,,highly confident,206,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,own-gemini-polish,h10-cs-SE,1,mixed,0%,100%,0%,0%,highly confident,169,web,"While initial applications of gamification exist in finance, health, and educati... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h10-cs-SE,2,mixed,0%,100%,0%,,highly confident,169,web,"While initial applications of gamification exist in finance, health, and educati... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h11-cs-SE,1,mixed,0%,100%,0%,0%,highly confident,164,web,Technological advances in software integration have revolutionized communication... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h11-cs-SE,2,mixed,0%,100%,0%,,highly confident,164,web,Technological advances in software integration have revolutionized communication... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h12-cs-SE,1,mixed,0%,100%,0%,0%,highly confident,172,web,"Because the internal mechanisms of these ""black-box"" services are hidden and sub... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h12-cs-SE,2,mixed,0%,100%,0%,,highly confident,172,web,"Because the internal mechanisms of these ""black-box"" services are hidden and sub... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h13-q-bio-PE,1,mixed,0%,100%,0%,0%,highly confident,157,web,Using a kinematic flow field coupled with a population-dynamics model of plankto... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h13-q-bio-PE,2,mixed,0%,100%,0%,,highly confident,157,web,Using a kinematic flow field coupled with a population-dynamics model of plankto... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]
+2026-12-12,own-gemini-polish,h14-q-bio-PE,1,mixed,0%,100%,0%,0%,highly confident,199,web,"The ""New York State on PAUSE"" executive order took effect on March 22, aiming to... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h14-q-bio-PE,2,mixed,0%,100%,0%,,highly confident,199,web,"The ""New York State on PAUSE"" executive order took effect on March 22, aiming to... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h15-q-bio-PE,1,mixed,0%,100%,0%,0%,highly confident,188,web,"To do so, we generalize the classic Susceptible-Infected-Removed (SIR) model by ... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h15-q-bio-PE,2,mixed,0%,100%,0%,,highly confident,188,web,"To do so, we generalize the classic Susceptible-Infected-Removed (SIR) model by ... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h16-q-bio-PE,1,mixed,0%,100%,0%,0%,highly confident,188,web,"Despite extensive research into various facets of the pandemic, the effect of ci... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-polish,h16-q-bio-PE,2,mixed,0%,100%,0%,,highly confident,188,web,"Despite extensive research into various facets of the pandemic, the effect of ci... [GPTZero headline: We are highly confident this text was human written and polished with AI] [tag: AI Polished]"
+2026-12-12,own-gemini-grammar,h01-cs-CR,1,human,0%,0%,100%,,highly confident,197,web,MAVLink is a lightweight communication protocol between Unmanned Aerial Vehicles... [green only] [model: Carbon (4 Carbon)]
+2026-12-12,own-gemini-grammar,h02-cs-CR,1,human,0%,0%,100%,,highly confident,235,web,"Most research in the area of intrusion detection requires datasets to develop, e... [green only]"
+2026-12-12,own-gemini-grammar,h03-cs-CR,1,human,0%,0%,100%,,highly confident,209,web,There was a time when the word security was only confined to the physical protec... [green only]
+2026-12-12,own-gemini-grammar,h04-cs-CR,1,human,0%,0%,100%,,highly confident,233,web,Spectre attacks and their many subsequent variants are a new vulnerability class... [green only]
+2026-12-12,own-gemini-grammar,h05-cs-LG,1,human,0%,0%,100%,,highly confident,194,web,"Virtual Human Simulation has been widely used for different purposes, such as co... [green only]"
+2026-12-12,own-gemini-grammar,h06-cs-LG,1,human,0%,0%,100%,,highly confident,198,web,"In this work, we define a collaborative and privacy-preserving machine teaching ... [green only]"
+2026-12-12,own-gemini-grammar,h07-cs-LG,1,human,0%,0%,100%,,highly confident,214,web,Federated learning performs distributed model training using local data hosted b... [green only]
+2026-12-12,own-gemini-grammar,h08-cs-LG,1,human,0%,0%,100%,,highly confident,250,web,The emergence of real-time auctions in online advertising has drawn huge attenti... [green only]
+2026-12-12,own-gemini-grammar,h09-cs-SE,1,human,0%,0%,100%,,highly confident,213,web,Identifying dependency call graphs of multilanguage software systems using stati... [green only]
+2026-12-12,own-gemini-grammar,h10-cs-SE,1,human,0%,0%,100%,,highly confident,204,web,"Organizations highly depend on enterprise systems (ES), which are unlikely to de... [green only]"
+2026-12-12,own-gemini-grammar,h11-cs-SE,1,human,0%,0%,100%,,highly confident,191,web,Technological advances regarding software integration processes have revolutioni... [green only]
+2026-12-12,own-gemini-grammar,h12-cs-SE,1,human,0%,0%,100%,,highly confident,180,web,Intelligent services provide the power of AI to developers via simple RESTful AP... [green only]
+2026-12-12,own-gemini-grammar,h13-q-bio-PE,1,human,0%,0%,100%,,highly confident,197,web,"In the marine environment, biological processes are strongly affected by oceanic... [green only]"
+2026-12-12,own-gemini-grammar,h14-q-bio-PE,1,human,0%,0%,100%,,highly confident,260,web,"The ""New York State on Pause"" executive order came into effect on March 22 with... [green only]"
+2026-12-12,own-gemini-grammar,h15-q-bio-PE,1,human,0%,0%,100%,,highly confident,248,web,"We study the influence of the rate of the attainment of herd immunity (HI), in t... [green only]"
+2026-12-12,own-gemini-grammar,h16-q-bio-PE,1,human,0%,0%,100%,,highly confident,245,web,The current outbreak of coronavirus disease 2019 (COVID-19) is an unprecedented... [green only]

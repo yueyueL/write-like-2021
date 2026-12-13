@@ -1,0 +1,13 @@
+MAVLink is a lightweight communication protocol between Unmanned Aerial Vehicles (UAVs) and ground control stations (GCSs). It defines a set of bi-directional messages exchanged between a UAV (aka drone) and a ground station. The messages carry information about the UAV's states and control commands sent from the ground station. However, the MAVLink protocol is not secure and has several vulnerabilities to different attacks that result in critical threats and safety concerns. Very few studies have provided solutions to this problem. In this paper, we discuss the security vulnerabilities of the MAVLink protocol and propose MAVSec, a security-integrated mechanism for MAVLink that leverages the use of encryption algorithms to ensure the protection of exchanged MAVLink messages between UAVs and GCSs. To validate MAVSec, we implemented it in ArduPilot and evaluated the performance of different encryption algorithms (i.e., AES-CBC, AES-CTR, RC4, and ChaCha20) in terms of memory usage and CPU consumption. The experimental results show that ChaCha20 has better performance and is more efficient than other encryption algorithms. Integrating ChaCha20 into MAVLink can guarantee its message confidentiality, without affecting its performance, while occupying less memory and CPU consumption, thus preserving memory and saving the battery for the resource-constrained drone.
+
+Corrections made:
+
+- "The MAVLink is lightweight..." → "MAVLink is a lightweight..." (Removed unnecessary article before the proper noun and added the missing indefinite article "a").
+- "carry out information" → "carry information" ("Carry out" means to execute a task; "carry" is the correct verb for transmitting data).
+- "different attack" → "different attacks" (Pluralized to agree with "different").
+- "Very few studies provided" → "Very few studies have provided" (Present perfect tense is required when referring to past research up to the present).
+- "discuss about the" → "discuss the" ("Discuss" is a transitive verb and does not take the preposition "about").
+- "Ardupilot" → "ArduPilot" (Corrected official capitalization; `(i.e.` updated to `(i.e.,` with standard comma).
+- "ChaCha20 have a better performance" → "ChaCha20 has better performance" (Singular verb "has" for singular subject "ChaCha20", and removed "a" before the uncountable noun "performance").
+- "its messages confidentiality" → "its message confidentiality" (Singular attributive noun "message", or alternatively "the confidentiality of its messages", to fix the missing apostrophe/awkward plural).
+- "thus, preserving" → "thus preserving" (Removed comma after "thus" when introducing a participial phrase rather than an independent clause).

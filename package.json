@@ -1,0 +1,15 @@
+{
+  "name": "write-like-2021",
+  "private": true,
+  "description": "Write academic English like papers published before AI writing tools, keeping every number, citation, and claim.",
+  "license": "MIT",
+  "repository": "github:yueyueL/write-like-2021",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./"
+    ]
+  }
+}

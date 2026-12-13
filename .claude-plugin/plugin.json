@@ -1,0 +1,27 @@
+{
+  "name": "write-like-2021",
+  "description": "Write academic English like papers published before AI writing tools, keeping every number, citation, and claim.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yueyueL",
+    "url": "https://github.com/yueyueL"
+  },
+  "homepage": "https://github.com/yueyueL/write-like-2021",
+  "repository": "https://github.com/yueyueL/write-like-2021",
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "papers",
+    "grant-proposals",
+    "phrasebank",
+    "humanizer",
+    "latex",
+    "writing",
+    "editing",
+    "proofreading",
+    "grammar"
+  ],
+  "skills": [
+    "./"
+  ]
+}

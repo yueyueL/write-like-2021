@@ -1,0 +1,7 @@
+Participants completed tasks 26% faster with the assistant, and most reported that it made writing boilerplate code less of a cognitive burden. However, the speed had a cost, because the security flaw we seeded in Task 3 was identified significantly less often in the assistant condition. Several participants also accepted suggestions and later admitted they had not fully understood them.
+
+Participants who treated the assistant as a collaborator questioned its output, tested edge cases, and rewrote as needed, and they achieved both speed and correctness. Those who treated it as an oracle did not. The contrast suggests that the value of an AI assistant depends on the quality of its suggestions and on how developers calibrate their trust.
+
+Tool designers could encourage verification instead of optimizing only for suggestion acceptance rates, for example by having an assistant highlight uncertain code regions, surface relevant tests, or explain the reasoning behind a suggestion. Educators should consider how to teach critical engagement with AI-generated code alongside its use.
+
+Limitations. Our sample of 48 participants is comparable to prior work, but it may not be fully representative of the broader developer population. The controlled lab setting may not capture the complexity of real-world development, and longitudinal deployments would show whether the findings hold in practice. We evaluated only one AI assistant, so results may differ for other assistants.

@@ -1,0 +1,21 @@
+SECTION: structured abstract (Background, Methods, Results, Conclusions) of an original research article on antimicrobial resistance in primary care (clinical epidemiology; biomedical journal); spelling as in the draft (multicentre, behaviour, hospitalization)
+MODE: specifics
+LENGTH: about 247 words, never more than 271 words
+FROZEN: section labels Background, Methods, Results, Conclusions; antimicrobial resistance (AMR), spelled out at its first use; community settings; low- and middle-income countries; urinary tract infections (UTIs); adult outpatients; multicentre cross-sectional; 14 primary care clinics; two urban districts; low-income households; January 2022; June 2023; 2,318; suspected UTI; EUCAST; multivariable logistic regression; multidrug resistance (MDR); 1,412; 60.9%; uropathogen; Escherichia coli; 68.4%; positive cultures; 41.2%; ciprofloxacin; nitrofurantoin; 4.1%; 23.7%; 52%; three months; adjusted OR 2.31, 95% CI 1.74–3.06; adjusted OR 1.89, 95% CI 1.32–2.71; 31%; 11.2%; 38.5%; first-line empirical therapy; clinic-level antibiograms
+
+LEDGER:
+P1 (label: Background) | gap | antimicrobial resistance (AMR) burden in community settings | poorly described, especially in low- and middle-income countries | - | hedge: none | rel: - | cite: none in draft | num: -
+P1 (label: Background) | aim | this study | prevalence of urinary tract infections (UTIs) resistant to antibiotics in adult outpatients, and the factors that determine it | - | hedge: none | rel: addresses P1-1 | cite: - | num: -
+P2 (label: Methods) | method | design | multicentre cross-sectional study in 14 primary care clinics in two urban districts, serving mostly low-income households; January 2022 to June 2023 | - | hedge: "mostly" | rel: - | cite: - | num: 14; two; January 2022; June 2023
+P2 (label: Methods) | method | cultures | urine from 2,318 adults, all with suspected UTI, cultured; susceptibility testing done per EUCAST guidelines | - | hedge: none | rel: - | cite: - | num: 2,318
+P2 (label: Methods) | method | multivariable logistic regression | identifies factors linked to multidrug resistance (MDR) | - | hedge: none | rel: - | cite: - | num: -
+P3 (label: Results) | result | samples with growth | 1,412 of the 2,318 samples (60.9%) grew a uropathogen | - | hedge: none | rel: - | cite: - | num: 1,412; 2,318; 60.9%
+P3 (label: Results) | result | Escherichia coli | the most common pathogen: 68.4% of positive cultures | - | hedge: none | rel: share of P3-1 | cite: - | num: 68.4%
+P3 (label: Results) | result | resistance in isolates | ciprofloxacin 41.2%, nitrofurantoin 4.1%; 23.7% MDR | - | hedge: none | rel: - | cite: - | num: 41.2%; 4.1%; 23.7% | note: denominator not specified
+P3 (label: Results) | result | antibiotic use in the previous three months | reported by 52% of patients; significant predictor of MDR | adjusted OR 2.31, 95% CI 1.74–3.06 | hedge: none | rel: - | cite: - | num: 52%; three months; adjusted OR 2.31, 95% CI 1.74–3.06
+P3 (label: Results) | result | recent hospitalization | significant predictor of MDR | adjusted OR 1.89, 95% CI 1.32–2.71 | hedge: none | rel: alongside P3-4 | cite: - | num: adjusted OR 1.89, 95% CI 1.32–2.71
+P3 (label: Results) | result | patients | 31% had obtained antibiotics without a prescription | - | hedge: none | rel: - | cite: - | num: 31% | note: time frame and denominator not specified; do not tie it to the three-month window
+P3 (label: Results) | result | MDR prevalence by clinic | ranged from 11.2% to 38.5% | - | hedge: none | rel: - | cite: - | num: 11.2%; 38.5%
+P3 (label: Results) | interpretation | local prescribing practices | influence this spread between clinics | - | hedge: "suggests" (added: the draft asserted this, but prescribing practices were not measured) | rel: explains P3-7 | cite: - | num: -
+P4 (label: Conclusions) | implication | nitrofurantoin | its low resistance (P3-3) supports it as first-line empirical therapy in this setting; recommended over ciprofloxacin as the default empirical choice | - | hedge: none | rel: from P3-3 | cite: - | num: -
+P4 (label: Conclusions) | implication | clinics | recommended: clinic-level antibiograms, updated yearly | - | hedge: none | rel: from P3-7 | cite: - | num: -
